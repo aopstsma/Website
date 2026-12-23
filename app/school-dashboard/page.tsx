@@ -722,9 +722,9 @@ export default function SchoolDashboardPage() {
                 </div>
               </div>
 
-              <div style={{ marginTop: '0.9rem', display: 'flex', gap: '0.75rem', alignItems: 'center', flexWrap: 'wrap' }}>
+              <div style={{ marginTop: '0.9rem' }}>
                 {drDepositPaid ? (
-                  <>
+                  <div style={{ display: 'flex', gap: '0.75rem', alignItems: 'center', flexWrap: 'wrap' }}>
                     <button
                       type="button"
                       onClick={() => setShowDrCertificateModal(true)}
@@ -748,26 +748,70 @@ export default function SchoolDashboardPage() {
                     <span style={{ fontSize: '0.78rem', color: '#047857', fontWeight: 600 }}>
                       Receipt: {drDepositReceipt?.receiptNo} ({drDepositReceipt?.paidAt})
                     </span>
-                  </>
+                  </div>
                 ) : (
-                  <button
-                    type="button"
-                    onClick={handlePayDrDeposit}
-                    disabled={payingDrDeposit}
+                  <div
                     style={{
-                      padding: '0.65rem 1.25rem',
-                      background: 'linear-gradient(135deg, #0B2545 0%, #15803D 100%)',
-                      color: '#FFFFFF',
-                      border: 'none',
-                      borderRadius: '6px',
-                      fontWeight: 700,
-                      fontSize: '0.85rem',
-                      cursor: 'pointer',
-                      boxShadow: '0 4px 12px rgba(11, 37, 69, 0.25)',
+                      display: 'grid',
+                      gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))',
+                      gap: '1rem',
+                      alignItems: 'center',
+                      background: '#FFFFFF',
+                      border: '1.5px solid #FDE68A',
+                      borderRadius: '10px',
+                      padding: '1rem',
                     }}
                   >
-                    {payingDrDeposit ? 'Connecting Gateway...' : '💳 Pay ₹25,000 DR Deposit via Gateway'}
-                  </button>
+                    <div style={{ textAlign: 'center' }}>
+                      <img
+                        src="/assets/img/aopstsma-dr-qr.jpg"
+                        alt="AOPSTSMA Axis Bank BharatQR for ₹25,000 DR Deposit"
+                        style={{
+                          width: '100%',
+                          maxWidth: '230px',
+                          borderRadius: '10px',
+                          border: '2px solid #0B2545',
+                          boxShadow: '0 6px 18px rgba(11, 37, 69, 0.14)',
+                        }}
+                      />
+                    </div>
+
+                    <div style={{ display: 'flex', flexDirection: 'column', gap: '0.65rem' }}>
+                      <div style={{ fontSize: '0.84rem', fontWeight: 800, color: '#0B2545' }}>
+                        📱 Scan Axis Bank QR &amp; Pay ₹25,000 DR Deposit
+                      </div>
+                      <div style={{ fontSize: '0.78rem', color: '#475569', lineHeight: 1.55 }}>
+                        <div><strong>Merchant:</strong> ALL ORISSA PRIVATE SECOND</div>
+                        <div><strong>MID:</strong> 037137019730012 &middot; <strong>TID:</strong> 31966878</div>
+                        <div><strong>Step 1:</strong> Scan QR via BHIM / UPI / PhonePe / GPay / Paytm &amp; pay <strong>₹25,000</strong>.</div>
+                        <div><strong>Step 2:</strong> Take payment screenshot &amp; share on WhatsApp for verification.</div>
+                      </div>
+
+                      <a
+                        href={`https://wa.me/916370987576?text=${encodeURIComponent(
+                          `Namaskar AOPSTSMA Secretariat,\n\nI have completed the ₹25,000 DR Deposit payment via Axis Bank QR.\n\nSchool Name: ${schoolInfo.name}\nZone: ${schoolInfo.zone}\nAmount: ₹25,000\n\nPlease find the payment screenshot attached for DR verification.`
+                        )}`}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        style={{
+                          display: 'inline-flex',
+                          alignItems: 'center',
+                          justifyContent: 'center',
+                          gap: '0.45rem',
+                          padding: '0.68rem 1.15rem',
+                          background: '#16A34A',
+                          color: '#FFFFFF',
+                          borderRadius: '8px',
+                          fontWeight: 800,
+                          fontSize: '0.85rem',
+                          textDecoration: 'none',
+                          boxShadow: '0 4px 12px rgba(22, 163, 74, 0.28)',
+                        }}
+                      >
+                        💬 Share Payment Screenshot on WhatsApp (+91 63709 87576)
+                      </a>
+                    </div>
+                  </div>
                 )}
               </div>
             </div>

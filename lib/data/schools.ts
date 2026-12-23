@@ -37,7 +37,7 @@ export interface SchoolCandidateRecord {
   slNo: number;
   rollLabel: string;
   name: string;
-  listType: 'Regular DR List (01–109)' | 'Supplementary DR List (01–06)';
+  listType: string;
   pageNo: number;
 }
 
@@ -989,6 +989,189 @@ export const ORISSA_NOBLE_CT_CANDIDATES: SchoolCandidateRecord[] = [
   { slNo: 115, rollLabel: 'S-06', name: 'MANOJ MOHAN BARAL', listType: 'Supplementary DR List (01–06)', pageNo: 7 },
 ];
 
+export const RAJADHANI_1989_91_CANDIDATES: SchoolCandidateRecord[] = [
+  // Page 1 (Sl. No. 01 to 20)
+  { slNo: 1, rollLabel: '001', name: 'ABHIRAM MOHAPATRA', listType: '1989–91 DR List (01–163)', pageNo: 1 },
+  { slNo: 2, rollLabel: '002', name: 'AHALYA SAHOO', listType: '1989–91 DR List (01–163)', pageNo: 1 },
+  { slNo: 3, rollLabel: '003', name: 'ALEKHA KUMAR SAHOO', listType: '1989–91 DR List (01–163)', pageNo: 1 },
+  { slNo: 4, rollLabel: '004', name: 'ALOK KUMAR DOLAI', listType: '1989–91 DR List (01–163)', pageNo: 1 },
+  { slNo: 5, rollLabel: '005', name: 'AMARESWAR KANDI', listType: '1989–91 DR List (01–163)', pageNo: 1 },
+  { slNo: 6, rollLabel: '006', name: 'ANIL KUMAR PRADHAN', listType: '1989–91 DR List (01–163)', pageNo: 1 },
+  { slNo: 7, rollLabel: '007', name: 'ANTARYAMI PURI', listType: '1989–91 DR List (01–163)', pageNo: 1 },
+  { slNo: 8, rollLabel: '008', name: 'ARATI SENAPATI', listType: '1989–91 DR List (01–163)', pageNo: 1 },
+  { slNo: 9, rollLabel: '009', name: 'ASANTI DAS', listType: '1989–91 DR List (01–163)', pageNo: 1 },
+  { slNo: 10, rollLabel: '010', name: 'ASHOK KUMAR LENKA', listType: '1989–91 DR List (01–163)', pageNo: 1 },
+  { slNo: 11, rollLabel: '011', name: 'BALABHADRA SAHOO', listType: '1989–91 DR List (01–163)', pageNo: 1 },
+  { slNo: 12, rollLabel: '012', name: 'BANSIDHAR PRADHAN', listType: '1989–91 DR List (01–163)', pageNo: 1 },
+  { slNo: 13, rollLabel: '013', name: 'BASANTA KUMAR BEHERA', listType: '1989–91 DR List (01–163)', pageNo: 1 },
+  { slNo: 14, rollLabel: '014', name: 'BASANTA KUMAR JENA', listType: '1989–91 DR List (01–163)', pageNo: 1 },
+  { slNo: 15, rollLabel: '015', name: 'BASANTA KUMAR PRADHAN', listType: '1989–91 DR List (01–163)', pageNo: 1 },
+  { slNo: 16, rollLabel: '016', name: 'BASANTA MANJARI BEHERA', listType: '1989–91 DR List (01–163)', pageNo: 1 },
+  { slNo: 17, rollLabel: '017', name: 'BASANTI DEI', listType: '1989–91 DR List (01–163)', pageNo: 1 },
+  { slNo: 18, rollLabel: '018', name: 'BASANTI SAMANTARAY', listType: '1989–91 DR List (01–163)', pageNo: 1 },
+  { slNo: 19, rollLabel: '019', name: 'BHABANI SANKAR DASH', listType: '1989–91 DR List (01–163)', pageNo: 1 },
+  { slNo: 20, rollLabel: '020', name: 'BHAGABAN BISWAL', listType: '1989–91 DR List (01–163)', pageNo: 1 },
+
+  // Page 2 (Sl. No. 21 to 40)
+  { slNo: 21, rollLabel: '021', name: 'BHANUMATI DEI', listType: '1989–91 DR List (01–163)', pageNo: 2 },
+  { slNo: 22, rollLabel: '022', name: 'BHASKAR CHANDRA PUJARI', listType: '1989–91 DR List (01–163)', pageNo: 2 },
+  { slNo: 23, rollLabel: '023', name: 'BIBEKANANDA PANDA', listType: '1989–91 DR List (01–163)', pageNo: 2 },
+  { slNo: 24, rollLabel: '024', name: 'BIBHUTI BHUSAN MOHANTY', listType: '1989–91 DR List (01–163)', pageNo: 2 },
+  { slNo: 25, rollLabel: '025', name: 'BIDULATA OJHA', listType: '1989–91 DR List (01–163)', pageNo: 2 },
+  { slNo: 26, rollLabel: '026', name: 'BIJAY KUMAR PATASANI', listType: '1989–91 DR List (01–163)', pageNo: 2 },
+  { slNo: 27, rollLabel: '027', name: 'BIJAY KUMAR TRIPATHY', listType: '1989–91 DR List (01–163)', pageNo: 2 },
+  { slNo: 28, rollLabel: '028', name: 'BIJAYA KUMAR MALLIK', listType: '1989–91 DR List (01–163)', pageNo: 2 },
+  { slNo: 29, rollLabel: '029', name: 'BINOD BIHARI PRADHAN', listType: '1989–91 DR List (01–163)', pageNo: 2 },
+  { slNo: 30, rollLabel: '030', name: 'BINOD CHANDRA SAHU', listType: '1989–91 DR List (01–163)', pageNo: 2 },
+  { slNo: 31, rollLabel: '031', name: 'BINOD KUMAR SAHOO', listType: '1989–91 DR List (01–163)', pageNo: 2 },
+  { slNo: 32, rollLabel: '032', name: 'BISHNU CHARAN SAHOO', listType: '1989–91 DR List (01–163)', pageNo: 2 },
+  { slNo: 33, rollLabel: '033', name: 'BISHNU PRASAD NAYAK', listType: '1989–91 DR List (01–163)', pageNo: 2 },
+  { slNo: 34, rollLabel: '034', name: 'BISHNU PRIYA PATRA', listType: '1989–91 DR List (01–163)', pageNo: 2 },
+  { slNo: 35, rollLabel: '035', name: 'CH. LAKSHMI NARAYAN PATRA', listType: '1989–91 DR List (01–163)', pageNo: 2 },
+  { slNo: 36, rollLabel: '036', name: 'CHITARANJAN MISHRA', listType: '1989–91 DR List (01–163)', pageNo: 2 },
+  { slNo: 37, rollLabel: '037', name: 'CHITRASEN PRADHAN', listType: '1989–91 DR List (01–163)', pageNo: 2 },
+  { slNo: 38, rollLabel: '038', name: 'CHITTARANJAN MOHARANA', listType: '1989–91 DR List (01–163)', pageNo: 2 },
+  { slNo: 39, rollLabel: '039', name: 'D. KANAK RATNAM', listType: '1989–91 DR List (01–163)', pageNo: 2 },
+  { slNo: 40, rollLabel: '040', name: 'DASARATHI BADAPANDA', listType: '1989–91 DR List (01–163)', pageNo: 2 },
+
+  // Page 3 (Sl. No. 41 to 60)
+  { slNo: 41, rollLabel: '041', name: 'DHABALESWAR JENA', listType: '1989–91 DR List (01–163)', pageNo: 3 },
+  { slNo: 42, rollLabel: '042', name: 'DHARMENDRA KR. PRADHAN', listType: '1989–91 DR List (01–163)', pageNo: 3 },
+  { slNo: 43, rollLabel: '043', name: 'DHOBA SWAIN', listType: '1989–91 DR List (01–163)', pageNo: 3 },
+  { slNo: 44, rollLabel: '044', name: 'DINABANDHU BARIK', listType: '1989–91 DR List (01–163)', pageNo: 3 },
+  { slNo: 45, rollLabel: '045', name: 'DUTIKRUSHNA PADHI', listType: '1989–91 DR List (01–163)', pageNo: 3 },
+  { slNo: 46, rollLabel: '046', name: 'G. SHYAMABABU PRUSTY', listType: '1989–91 DR List (01–163)', pageNo: 3 },
+  { slNo: 47, rollLabel: '047', name: 'GIRIJA PRASAD RATH', listType: '1989–91 DR List (01–163)', pageNo: 3 },
+  { slNo: 48, rollLabel: '048', name: 'GITANJALI SWAIN', listType: '1989–91 DR List (01–163)', pageNo: 3 },
+  { slNo: 49, rollLabel: '049', name: 'GITANJALI NAYAK', listType: '1989–91 DR List (01–163)', pageNo: 3 },
+  { slNo: 50, rollLabel: '050', name: 'GOKUL CHANDRA SAHOO', listType: '1989–91 DR List (01–163)', pageNo: 3 },
+  { slNo: 51, rollLabel: '051', name: 'GOPAL KRUSHNA JENA', listType: '1989–91 DR List (01–163)', pageNo: 3 },
+  { slNo: 52, rollLabel: '052', name: 'GOPAL KRUSHNA MOHAKUDA', listType: '1989–91 DR List (01–163)', pageNo: 3 },
+  { slNo: 53, rollLabel: '053', name: 'HEMALATA SAHU', listType: '1989–91 DR List (01–163)', pageNo: 3 },
+  { slNo: 54, rollLabel: '054', name: 'HRUSIKESH PARIDA', listType: '1989–91 DR List (01–163)', pageNo: 3 },
+  { slNo: 55, rollLabel: '055', name: 'ISWAR CHANDRA SETHI', listType: '1989–91 DR List (01–163)', pageNo: 3 },
+  { slNo: 56, rollLabel: '056', name: 'JABIN AKHTAR KHANUM', listType: '1989–91 DR List (01–163)', pageNo: 3 },
+  { slNo: 57, rollLabel: '057', name: 'JAGABANDHU SAHOO', listType: '1989–91 DR List (01–163)', pageNo: 3 },
+  { slNo: 58, rollLabel: '058', name: 'JAGANMALLIK SRICHANDAN', listType: '1989–91 DR List (01–163)', pageNo: 3 },
+  { slNo: 59, rollLabel: '059', name: 'JAGILI SAHOO', listType: '1989–91 DR List (01–163)', pageNo: 3 },
+  { slNo: 60, rollLabel: '060', name: 'KABIRAJ GOUDA', listType: '1989–91 DR List (01–163)', pageNo: 3 },
+
+  // Page 4 (Sl. No. 61 to 80)
+  { slNo: 61, rollLabel: '061', name: 'KABIRAJ SAHOO', listType: '1989–91 DR List (01–163)', pageNo: 4 },
+  { slNo: 62, rollLabel: '062', name: 'KALPANA DASH', listType: '1989–91 DR List (01–163)', pageNo: 4 },
+  { slNo: 63, rollLabel: '063', name: 'KALPANA DIGAL', listType: '1989–91 DR List (01–163)', pageNo: 4 },
+  { slNo: 64, rollLabel: '064', name: 'KALPANA NAYAK', listType: '1989–91 DR List (01–163)', pageNo: 4 },
+  { slNo: 65, rollLabel: '065', name: 'KALU CHARAN JENA', listType: '1989–91 DR List (01–163)', pageNo: 4 },
+  { slNo: 66, rollLabel: '066', name: 'KASHIRI JENA', listType: '1989–91 DR List (01–163)', pageNo: 4 },
+  { slNo: 67, rollLabel: '067', name: 'KEDARNATH PRADHAN', listType: '1989–91 DR List (01–163)', pageNo: 4 },
+  { slNo: 68, rollLabel: '068', name: 'KHADAL GOUDA', listType: '1989–91 DR List (01–163)', pageNo: 4 },
+  { slNo: 69, rollLabel: '069', name: 'KHIROD KUMAR MAHAPATRA', listType: '1989–91 DR List (01–163)', pageNo: 4 },
+  { slNo: 70, rollLabel: '070', name: 'KRUPASINDHU BISOI', listType: '1989–91 DR List (01–163)', pageNo: 4 },
+  { slNo: 71, rollLabel: '071', name: 'LADA KISHORE JENA', listType: '1989–91 DR List (01–163)', pageNo: 4 },
+  { slNo: 72, rollLabel: '072', name: 'LALITA KUMAR PRADHAN', listType: '1989–91 DR List (01–163)', pageNo: 4 },
+  { slNo: 73, rollLabel: '073', name: 'LAXMIDHAR KAR', listType: '1989–91 DR List (01–163)', pageNo: 4 },
+  { slNo: 74, rollLabel: '074', name: 'LAXMIDHAR PRADHAN', listType: '1989–91 DR List (01–163)', pageNo: 4 },
+  { slNo: 75, rollLabel: '075', name: 'LAXMINARAYAN MOHANTY', listType: '1989–91 DR List (01–163)', pageNo: 4 },
+  { slNo: 76, rollLabel: '076', name: 'LINGARAJ MISHRA', listType: '1989–91 DR List (01–163)', pageNo: 4 },
+  { slNo: 77, rollLabel: '077', name: 'LOKANATH BEHERA', listType: '1989–91 DR List (01–163)', pageNo: 4 },
+  { slNo: 78, rollLabel: '078', name: 'MADAN MOHAN PATRA', listType: '1989–91 DR List (01–163)', pageNo: 4 },
+  { slNo: 79, rollLabel: '079', name: 'MAHADEV SAHOO', listType: '1989–91 DR List (01–163)', pageNo: 4 },
+  { slNo: 80, rollLabel: '080', name: 'MAKARDHWAJ MAHAPATRA', listType: '1989–91 DR List (01–163)', pageNo: 4 },
+
+  // Page 5 (Sl. No. 81 to 100)
+  { slNo: 81, rollLabel: '081', name: 'MAMATA BARIK', listType: '1989–91 DR List (01–163)', pageNo: 5 },
+  { slNo: 82, rollLabel: '082', name: 'MAMATA KUMARI SAHOO', listType: '1989–91 DR List (01–163)', pageNo: 5 },
+  { slNo: 83, rollLabel: '083', name: 'MAMATA KUMARI SARANGI', listType: '1989–91 DR List (01–163)', pageNo: 5 },
+  { slNo: 84, rollLabel: '084', name: 'MAMATA MAHAPATRA', listType: '1989–91 DR List (01–163)', pageNo: 5 },
+  { slNo: 85, rollLabel: '085', name: 'MANJULATA KALASH', listType: '1989–91 DR List (01–163)', pageNo: 5 },
+  { slNo: 86, rollLabel: '086', name: 'MINA KUMARI KHATEI', listType: '1989–91 DR List (01–163)', pageNo: 5 },
+  { slNo: 87, rollLabel: '087', name: 'MINAKSHI TALIA', listType: '1989–91 DR List (01–163)', pageNo: 5 },
+  { slNo: 88, rollLabel: '088', name: 'NAKULA SAHOO', listType: '1989–91 DR List (01–163)', pageNo: 5 },
+  { slNo: 89, rollLabel: '089', name: 'NARAYAN OJHA', listType: '1989–91 DR List (01–163)', pageNo: 5 },
+  { slNo: 90, rollLabel: '090', name: 'NILACHAL PRADHAN', listType: '1989–91 DR List (01–163)', pageNo: 5 },
+  { slNo: 91, rollLabel: '091', name: 'NETRANANDA SWAIN', listType: '1989–91 DR List (01–163)', pageNo: 5 },
+  { slNo: 92, rollLabel: '092', name: 'NILACHAL PANIGRAHI', listType: '1989–91 DR List (01–163)', pageNo: 5 },
+  { slNo: 93, rollLabel: '093', name: 'NILAMANI BEHERA', listType: '1989–91 DR List (01–163)', pageNo: 5 },
+  { slNo: 94, rollLabel: '094', name: 'NILAMBARA PADHI', listType: '1989–91 DR List (01–163)', pageNo: 5 },
+  { slNo: 95, rollLabel: '095', name: 'NILAYA PRADHAN', listType: '1989–91 DR List (01–163)', pageNo: 5 },
+  { slNo: 96, rollLabel: '096', name: 'NIRMALA KUMARI SWAIN', listType: '1989–91 DR List (01–163)', pageNo: 5 },
+  { slNo: 97, rollLabel: '097', name: 'NIRMALA SWAIN', listType: '1989–91 DR List (01–163)', pageNo: 5 },
+  { slNo: 98, rollLabel: '098', name: 'PADMALOCHAN MAHAPATRA', listType: '1989–91 DR List (01–163)', pageNo: 5 },
+  { slNo: 99, rollLabel: '099', name: 'PADMANABHA KHADANGA', listType: '1989–91 DR List (01–163)', pageNo: 5 },
+  { slNo: 100, rollLabel: '100', name: 'PADMINI BARIK', listType: '1989–91 DR List (01–163)', pageNo: 5 },
+
+  // Page 6 (Sl. No. 101 to 120)
+  { slNo: 101, rollLabel: '101', name: 'PARAMANANDA KHATEI', listType: '1989–91 DR List (01–163)', pageNo: 6 },
+  { slNo: 102, rollLabel: '102', name: 'PITABAS PATRO', listType: '1989–91 DR List (01–163)', pageNo: 6 },
+  { slNo: 103, rollLabel: '103', name: 'PITAMBAR PANDA', listType: '1989–91 DR List (01–163)', pageNo: 6 },
+  { slNo: 104, rollLabel: '104', name: 'PRABESH KUMAR PATRA', listType: '1989–91 DR List (01–163)', pageNo: 6 },
+  { slNo: 105, rollLabel: '105', name: 'PRAFULLA CHANDRA BEHERA', listType: '1989–91 DR List (01–163)', pageNo: 6 },
+  { slNo: 106, rollLabel: '106', name: 'PRAHALLAD NAYAK', listType: '1989–91 DR List (01–163)', pageNo: 6 },
+  { slNo: 107, rollLabel: '107', name: 'PRAKASH CHANDRA MAHAPATRA', listType: '1989–91 DR List (01–163)', pageNo: 6 },
+  { slNo: 108, rollLabel: '108', name: 'PRAMOD KISHORE PALAI', listType: '1989–91 DR List (01–163)', pageNo: 6 },
+  { slNo: 109, rollLabel: '109', name: 'PRAMODA CHANDRA SWAIN', listType: '1989–91 DR List (01–163)', pageNo: 6 },
+  { slNo: 110, rollLabel: '110', name: 'PRAMODA KUMAR MAHAPATRA', listType: '1989–91 DR List (01–163)', pageNo: 6 },
+  { slNo: 111, rollLabel: '111', name: 'PRANATI ACHARYA', listType: '1989–91 DR List (01–163)', pageNo: 6 },
+  { slNo: 112, rollLabel: '112', name: 'PRASANT KUMAR PATRA', listType: '1989–91 DR List (01–163)', pageNo: 6 },
+  { slNo: 113, rollLabel: '113', name: 'PRASANT KUMAR SWAIN', listType: '1989–91 DR List (01–163)', pageNo: 6 },
+  { slNo: 114, rollLabel: '114', name: 'PRASANTA KUMAR GOUDA', listType: '1989–91 DR List (01–163)', pageNo: 6 },
+  { slNo: 115, rollLabel: '115', name: 'PRASANTA KUMAR NAYAK', listType: '1989–91 DR List (01–163)', pageNo: 6 },
+  { slNo: 116, rollLabel: '116', name: 'PRASUNABALLARI KHADANGA', listType: '1989–91 DR List (01–163)', pageNo: 6 },
+  { slNo: 117, rollLabel: '117', name: 'PRATAP CHANDRA GOUDA', listType: '1989–91 DR List (01–163)', pageNo: 6 },
+  { slNo: 118, rollLabel: '118', name: 'PURNA CHANDRA SWAIN', listType: '1989–91 DR List (01–163)', pageNo: 6 },
+  { slNo: 119, rollLabel: '119', name: 'RABI NARAYAN SAHOO', listType: '1989–91 DR List (01–163)', pageNo: 6 },
+  { slNo: 120, rollLabel: '120', name: 'RAJENDRA KUMAR SAHU', listType: '1989–91 DR List (01–163)', pageNo: 6 },
+
+  // Page 7 (Sl. No. 121 to 140)
+  { slNo: 121, rollLabel: '121', name: 'RAJENDRA NARAYAN BEHERA', listType: '1989–91 DR List (01–163)', pageNo: 7 },
+  { slNo: 122, rollLabel: '122', name: 'RAMA CHANDRA PRADHAN', listType: '1989–91 DR List (01–163)', pageNo: 7 },
+  { slNo: 123, rollLabel: '123', name: 'RAMA PRADHAN', listType: '1989–91 DR List (01–163)', pageNo: 7 },
+  { slNo: 124, rollLabel: '124', name: 'RAMESH CHANDRA PANIGRAHI', listType: '1989–91 DR List (01–163)', pageNo: 7 },
+  { slNo: 125, rollLabel: '125', name: 'RAMESH CHANDRA PRADHAN', listType: '1989–91 DR List (01–163)', pageNo: 7 },
+  { slNo: 126, rollLabel: '126', name: 'RANJAN KUMAR RANA', listType: '1989–91 DR List (01–163)', pageNo: 7 },
+  { slNo: 127, rollLabel: '127', name: 'RANJITA SATAPATHY', listType: '1989–91 DR List (01–163)', pageNo: 7 },
+  { slNo: 128, rollLabel: '128', name: 'RASMITA MISHRA', listType: '1989–91 DR List (01–163)', pageNo: 7 },
+  { slNo: 129, rollLabel: '129', name: 'RUPASRI PANDA', listType: '1989–91 DR List (01–163)', pageNo: 7 },
+  { slNo: 130, rollLabel: '130', name: 'SABITA MAHANTY', listType: '1989–91 DR List (01–163)', pageNo: 7 },
+  { slNo: 131, rollLabel: '131', name: 'SABITRI DAS', listType: '1989–91 DR List (01–163)', pageNo: 7 },
+  { slNo: 132, rollLabel: '132', name: 'SAHADEB SWAIN', listType: '1989–91 DR List (01–163)', pageNo: 7 },
+  { slNo: 133, rollLabel: '133', name: 'SANDHYARANI DEVI', listType: '1989–91 DR List (01–163)', pageNo: 7 },
+  { slNo: 134, rollLabel: '134', name: 'SANDHYARANI ROUT', listType: '1989–91 DR List (01–163)', pageNo: 7 },
+  { slNo: 135, rollLabel: '135', name: 'SANTILATA BISOI', listType: '1989–91 DR List (01–163)', pageNo: 7 },
+  { slNo: 136, rollLabel: '136', name: 'SANTOSH KUMAR SAHU', listType: '1989–91 DR List (01–163)', pageNo: 7 },
+  { slNo: 137, rollLabel: '137', name: 'SANTOSH KUMAR SARANGI', listType: '1989–91 DR List (01–163)', pageNo: 7 },
+  { slNo: 138, rollLabel: '138', name: 'SANTOSH KUMAR MISHRA', listType: '1989–91 DR List (01–163)', pageNo: 7 },
+  { slNo: 139, rollLabel: '139', name: 'SARAT CHANDRA NAYAK', listType: '1989–91 DR List (01–163)', pageNo: 7 },
+  { slNo: 140, rollLabel: '140', name: 'SARAT DASH', listType: '1989–91 DR List (01–163)', pageNo: 7 },
+
+  // Page 8 (Sl. No. 141 to 160)
+  { slNo: 141, rollLabel: '141', name: 'SARAT KUMAR PANDA', listType: '1989–91 DR List (01–163)', pageNo: 8 },
+  { slNo: 142, rollLabel: '142', name: 'SARATA KUMAR SAHOO', listType: '1989–91 DR List (01–163)', pageNo: 8 },
+  { slNo: 143, rollLabel: '143', name: 'SAROJINI SAHOO', listType: '1989–91 DR List (01–163)', pageNo: 8 },
+  { slNo: 144, rollLabel: '144', name: 'SASIKALA BARIK', listType: '1989–91 DR List (01–163)', pageNo: 8 },
+  { slNo: 145, rollLabel: '145', name: 'SATYABRATA PATTANAYAK', listType: '1989–91 DR List (01–163)', pageNo: 8 },
+  { slNo: 146, rollLabel: '146', name: 'SNEHAMANJARI DASH', listType: '1989–91 DR List (01–163)', pageNo: 8 },
+  { slNo: 147, rollLabel: '147', name: 'SUBASHA CHANDRA PATRA', listType: '1989–91 DR List (01–163)', pageNo: 8 },
+  { slNo: 148, rollLabel: '148', name: 'SUBHASINI SAHOO', listType: '1989–91 DR List (01–163)', pageNo: 8 },
+  { slNo: 149, rollLabel: '149', name: 'SUBHRANSU SEKHAR SAHOO', listType: '1989–91 DR List (01–163)', pageNo: 8 },
+  { slNo: 150, rollLabel: '150', name: 'SUBODH KUMAR PRADHAN', listType: '1989–91 DR List (01–163)', pageNo: 8 },
+  { slNo: 151, rollLabel: '151', name: 'SUDHIR KUMAR PRADHAN', listType: '1989–91 DR List (01–163)', pageNo: 8 },
+  { slNo: 152, rollLabel: '152', name: 'SUKANTI KUMARI JETHY', listType: '1989–91 DR List (01–163)', pageNo: 8 },
+  { slNo: 153, rollLabel: '153', name: 'SUKANTI MISHRA', listType: '1989–91 DR List (01–163)', pageNo: 8 },
+  { slNo: 154, rollLabel: '154', name: 'SULEKHA PADHY', listType: '1989–91 DR List (01–163)', pageNo: 8 },
+  { slNo: 155, rollLabel: '155', name: 'SUNILA KUMAR DASH', listType: '1989–91 DR List (01–163)', pageNo: 8 },
+  { slNo: 156, rollLabel: '156', name: 'SURENDRA MUDULI', listType: '1989–91 DR List (01–163)', pageNo: 8 },
+  { slNo: 157, rollLabel: '157', name: 'SURESH CHANDRA SAHOO', listType: '1989–91 DR List (01–163)', pageNo: 8 },
+  { slNo: 158, rollLabel: '158', name: 'SUSAMA KUMARI NAYAK', listType: '1989–91 DR List (01–163)', pageNo: 8 },
+  { slNo: 159, rollLabel: '159', name: 'SUSAMA KUMARI SATAPATHY', listType: '1989–91 DR List (01–163)', pageNo: 8 },
+  { slNo: 160, rollLabel: '160', name: 'SUSANTA KUMAR BEHERA', listType: '1989–91 DR List (01–163)', pageNo: 8 },
+
+  // Page 9 (Sl. No. 161 to 163)
+  { slNo: 161, rollLabel: '161', name: 'SWADHINA NAYAK', listType: '1989–91 DR List (01–163)', pageNo: 9 },
+  { slNo: 162, rollLabel: '162', name: 'SWARNAKANTI SAHOO', listType: '1989–91 DR List (01–163)', pageNo: 9 },
+  { slNo: 163, rollLabel: '163', name: 'SWARNALATA SAMANTRAY', listType: '1989–91 DR List (01–163)', pageNo: 9 },
+];
+
 export function getSchoolFullDetails(school: School, fallbackIndex = 1): SchoolFullDetails {
   const zone = getZoneDetails(school.zone);
   const sl = school.slNo || fallbackIndex;
@@ -997,6 +1180,70 @@ export function getSchoolFullDetails(school: School, fallbackIndex = 1): SchoolF
 
   const isOrissaNoble =
     school.name.toLowerCase().includes('noble') || school.name.toLowerCase().includes('nobel');
+  const isRajadhani = school.name.toLowerCase().includes('rajadhani');
+
+  if (isRajadhani) {
+    return {
+      schoolCode: 'SCH-BBS-01',
+      slNo: sl,
+      name: 'Rajadhani School Of Education',
+      zoneId: 'bhubaneswar',
+      zoneName: zone.fullTitle || 'Bhubaneswar Zone (BBS)',
+      zoneShortCode: zone.code || 'BZB-HQ',
+      district: 'Khordha',
+      address: {
+        at: 'ICERT Bhawan, Plot No. 4971/8, V.S.S. Nagar',
+        po: 'V.S.S. Nagar',
+        via: 'Bhubaneswar',
+        circle: 'Khordha',
+        educationalDistrict: 'Bhubaneswar',
+        block: 'Bhubaneswar',
+        atPo: 'At: ICERT Bhawan, Plot No. 4971/8, V.S.S. Nagar, Bhubaneswar-7',
+        dist: 'Khordha',
+        pin: '751007',
+      },
+      secretary: {
+        name: 'Nirmal Kanta Mohanty',
+        designation: 'Headmaster / Head of the Institution',
+        idCardNo: 'AOP-HM-BBS-01',
+        phone: '+91 63709 87576',
+        whatsapp: '916370987576',
+        email: 'rajadhani.bbsr@aopstsma.in',
+        photo: '/assets/img/secretary-avatar.svg',
+      },
+      batches: [
+        {
+          order: '1st Batch',
+          batchLabel: '1989 - 1990 Batch (163 DR Candidates: 1989–91)',
+          session: '1989 - 1990 Batch',
+          remarks: '163 Verified Candidates in BSE Exam Form No. 29 (1989–91, ₹58,680/- Bank Drafts)',
+        },
+        {
+          order: '2nd Batch',
+          batchLabel: '1990 - 1991 Batch (163 DR Candidates: 1989–91)',
+          session: '1990 - 1991 Batch',
+          remarks: '2-Year C.T. Training Batch (1989–91) — Verified under BSE Exam Form No. 29',
+        },
+        {
+          order: '3rd Batch',
+          batchLabel: '1991 - 1992 Batch',
+          session: '1991 - 1992 Batch',
+          remarks: '3rd Recognized C.T. Training Batch (1991–1992)',
+        },
+        {
+          order: 'Other Batch',
+          batchLabel: '1992 - 1993 Other Batch',
+          session: '1992 - 1993 Other Batch',
+          remarks: 'Subsequent & Additional Batch Records (1992–1993)',
+        },
+      ],
+      invigilators: zone.centres || [],
+      drFormPdf: '/assets/docs/rajadhani-school-dr-1989-91.pdf',
+      drFormDate: '14/08/2009',
+      drExamYear: '1989-91',
+      candidates: RAJADHANI_1989_91_CANDIDATES,
+    };
+  }
 
   if (isOrissaNoble) {
     return {

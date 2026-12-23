@@ -870,7 +870,7 @@ export default function SchoolsClient() {
                 <div style={{ display: 'flex', alignItems: 'center', gap: '0.65rem', flexWrap: 'wrap' }}>
                   <input
                     type="search"
-                    placeholder="Search 115 candidates by name or roll..."
+                    placeholder={`Search ${activeDetails.candidates.length} candidates by name or roll...`}
                     value={candidateQuery}
                     onChange={(e) => setCandidateQuery(e.target.value)}
                     style={{
@@ -897,7 +897,7 @@ export default function SchoolsClient() {
                         border: '1.5px solid #D97706',
                       }}
                     >
-                      📥 View / Download Original PDF (7 Pages)
+                      📥 View / Download Official DR PDF
                     </a>
                   )}
                 </div>
@@ -1494,7 +1494,7 @@ export default function SchoolsClient() {
                           border: '1.5px solid #D97706',
                         }}
                       >
-                        📥 Open Official PDF (7 Pages)
+                        📥 Open Official DR PDF
                       </a>
                     )}
                   </div>
@@ -1542,7 +1542,7 @@ export default function SchoolsClient() {
                             </td>
                             <td style={{ padding: '0.45rem 0.7rem', color: '#334155' }}>{c.listType}</td>
                             <td style={{ padding: '0.45rem 0.7rem', fontWeight: 700, color: '#0369A1' }}>
-                              Page {c.pageNo} of 7
+                              Page {c.pageNo}
                             </td>
                           </tr>
                         ))}
