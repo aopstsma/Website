@@ -559,12 +559,12 @@ export default function SchoolsClient() {
                 <button
                   type="button"
                   onClick={() => {
-                    const noble = SCHOOLS.find((s) =>
-                      s.name.toLowerCase().includes('noble c.t')
+                    const raj = SCHOOLS.find((s) =>
+                      s.name.toLowerCase().includes('rajadhani')
                     );
-                    if (noble) {
+                    if (raj) {
                       setSelectedZone('bhubaneswar');
-                      setActiveSchool(noble);
+                      setActiveSchool(raj);
                       setActiveCentreIdx(0);
                       setShowBatches(true);
                     }
@@ -580,7 +580,7 @@ export default function SchoolsClient() {
                     cursor: 'pointer',
                   }}
                 >
-                  📄 View Orissa Noble C.T. School (115 Candidates PDF)
+                  📄 View Rajadhani School Of Education (545 Candidates: 1989–93)
                 </button>
               </div>
             </div>
@@ -854,7 +854,7 @@ export default function SchoolsClient() {
                       marginBottom: '0.3rem',
                     }}
                   >
-                    ✓ VERIFIED B.S.E. EXAM FORM NO. 29 &bull; DATED {activeDetails.drFormDate || '22/06/2009'}
+                    ✓ VERIFIED B.S.E. EXAM FORM NO. 29 &bull; DATED {activeDetails.drFormDate || '03/09/2009'}
                   </span>
                   <h4 style={{ margin: 0, fontSize: '1.1rem', color: '#0B2545', fontWeight: 900 }}>
                     📋 Descriptive Roll (DR) of {activeDetails.candidates.length} Candidates —{' '}
@@ -1480,7 +1480,7 @@ export default function SchoolsClient() {
                         marginBottom: '0.25rem',
                       }}
                     >
-                      ✓ VERIFIED B.S.E. EXAM FORM NO. 29 &bull; DATED {modalSchool.drFormDate || '22/06/2009'}
+                      ✓ VERIFIED B.S.E. EXAM FORM NO. 29 &bull; DATED {modalSchool.drFormDate || '03/09/2009'}
                     </span>
                     <h4 style={{ margin: 0, fontSize: '1.05rem', color: '#0B2545', fontWeight: 900 }}>
                       📋 Descriptive Roll (DR) of {modalSchool.candidates.length} Candidates
