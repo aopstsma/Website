@@ -4500,8 +4500,11 @@ p { margin: 0 0 1.1em; max-width: 68ch; }
   color: #0B2545;
   font-weight: 700;
   font-size: 0.88rem;
+  width: 100%;
   max-width: 100%;
-  min-width: 250px;
+  min-width: 0;
+  box-sizing: border-box;
+  text-overflow: ellipsis;
   cursor: pointer;
 }
 
@@ -4784,7 +4787,14 @@ p { margin: 0 0 1.1em; max-width: 68ch; }
   }
   .notebook-zone-hierarchy-grid,
   .notebook-school-top-grid {
-    grid-template-columns: 1fr !important;
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+  .notebook-school-top-grid > div {
+    min-width: 0;
+    max-width: 100%;
+  }
+  .czc-flowchart-shell {
+    overflow-x: hidden;
   }
 }
 

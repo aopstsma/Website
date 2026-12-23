@@ -575,9 +575,13 @@ export default function SchoolsClient() {
                     color: '#14532D',
                     fontWeight: 900,
                     fontSize: '0.8rem',
-                    padding: '0.45rem 0.95rem',
-                    borderRadius: '999px',
+                    padding: '0.5rem 0.95rem',
+                    borderRadius: '14px',
                     cursor: 'pointer',
+                    maxWidth: '100%',
+                    whiteSpace: 'normal',
+                    textAlign: 'left',
+                    lineHeight: 1.35,
                   }}
                 >
                   📄 View Rajadhani School Of Education (545 Candidates: 1989–93)
