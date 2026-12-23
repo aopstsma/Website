@@ -2,7 +2,7 @@
    AOPSTSMA — Verified Student & Member School Database
    ============================================================ */
 
-import { RAJADHANI_1989_91_CANDIDATES } from '@/lib/data/schools';
+import { SCHOOLS, RAJADHANI_1989_91_CANDIDATES } from '@/lib/data/schools';
 import {
   RAJADHANI_1990_92_CANDIDATES,
   RAJADHANI_1991_93_CANDIDATES,
@@ -202,36 +202,28 @@ export function getAllStudents(): StudentRecord[] {
   return [...getUploadedStudents(), ...INITIAL_STUDENTS];
 }
 
-// Member School Accounts (For Login)
-export const SCHOOL_ACCOUNTS: SchoolAccount[] = [
-  {
-    schoolId: 'SCH-BBS-01',
-    schoolName: 'Rajadhani School Of Education',
-    zoneId: 'bhubaneswar',
-    district: 'Khordha',
-    username: 'rajadhani.bbs',
-    passwordHash: 'aopstsma1980',
-    contactEmail: 'contact@rajadhani.edu.in',
-    contactPhone: '+91 63709 87576',
-  },
-  {
-    schoolId: 'SCH-BBS-02',
-    schoolName: 'Orissa Noble C.T. School',
-    zoneId: 'bhubaneswar',
-    district: 'Khurda',
-    username: 'nobel.bbs',
-    passwordHash: 'aopstsma1980',
-    contactEmail: 'orissa.noble.ct@aopstsma.in',
-    contactPhone: '0674-2397022',
-  },
-  {
-    schoolId: 'SCH-CEN-01',
-    schoolName: 'Jagannath Secondary Training School',
-    zoneId: 'central',
-    district: 'Cuttack',
-    username: 'jagannath.cuttack',
-    passwordHash: 'aopstsma1980',
-    contactEmail: 'jsts.cuttack@gmail.com',
-    contactPhone: '+91 70081 23456',
-  },
-];
+const ZONE_LOGIN_PREFIX: Record<string, string> = {
+  balasore: 'bzb',
+  central: 'czc',
+  bhubaneswar: 'bbs',
+  sambalpur: 'szs',
+  ganjam: 'bzg',
+};
+
+// Member School Accounts (All 90 Member Schools with Unique Login ID & Password)
+export const SCHOOL_ACCOUNTS: SchoolAccount[] = SCHOOLS.map((s, idx) => {
+  const prefix = ZONE_LOGIN_PREFIX[s.zone] || 'sch';
+  const num = String(s.slNo || idx + 1).padStart(2, '0');
+  const username = `${prefix}${num}`;
+  const password = `aop@${prefix}${num}`;
+  return {
+    schoolId: s.code || `SCH-${prefix.toUpperCase()}-${num}`,
+    schoolName: s.name,
+    zoneId: s.zone,
+    district: s.district,
+    username,
+    passwordHash: password,
+    contactEmail: s.email || `${username}@aopstsma.in`,
+    contactPhone: s.secretaryPhone || '+91 63709 87576',
+  };
+});

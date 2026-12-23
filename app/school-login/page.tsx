@@ -4,6 +4,7 @@ import { useState, useMemo } from 'react';
 import { useRouter } from 'next/navigation';
 import Image from 'next/image';
 import { ZONES, SCHOOLS, getSchoolFullDetails } from '@/lib/data/schools';
+import { SCHOOL_ACCOUNTS } from '@/lib/data/students';
 
 type LoginTab = 'dr_otp' | 'credentials';
 
@@ -178,37 +179,61 @@ export default function SchoolLoginPage() {
     }
   };
 
-  // Legacy Credential Login Handler
+  // Credential Login Handler (All 90 Member Schools + Legacy Credentials)
   const handleCredentialLogin = (e: React.FormEvent) => {
     e.preventDefault();
     setError(null);
     setLoading(true);
 
-    if (
-      (username === 'rajadhani.bbs' || username === 'nobel.bbs' || username === 'admin') &&
-      password === 'aopstsma1980'
-    ) {
+    const cleanUser = username.trim().toLowerCase();
+    const cleanPass = password.trim();
+    const matchedAccount = SCHOOL_ACCOUNTS.find(
+      (acc) =>
+        (acc.username.toLowerCase() === cleanUser ||
+          acc.schoolId.toLowerCase() === cleanUser) &&
+        acc.passwordHash === cleanPass
+    );
+
+    const isLegacyValid =
+      (cleanUser === 'rajadhani.bbs' || cleanUser === 'nobel.bbs' || cleanUser === 'admin') &&
+      cleanPass === 'aopstsma1980';
+
+    if (matchedAccount || isLegacyValid) {
       setTimeout(() => {
         setLoading(false);
         if (typeof window !== 'undefined') {
-          const isNoble = username === 'nobel.bbs';
-          sessionStorage.setItem('school_user', username);
-          sessionStorage.setItem(
-            'school_name',
-            isNoble ? 'Orissa Noble C.T. School' : 'Rajadhani School Of Education'
-          );
-          sessionStorage.setItem('school_zone', 'bhubaneswar');
-          sessionStorage.setItem(
-            'school_authority',
-            isNoble ? 'Santosh Kumar Behera' : 'Raj Kishore Jena'
-          );
+          if (matchedAccount) {
+            const matchedSchoolObj = SCHOOLS.find((s) => s.name === matchedAccount.schoolName);
+            const details = matchedSchoolObj
+              ? getSchoolFullDetails(matchedSchoolObj, matchedSchoolObj.slNo || 1)
+              : null;
+            sessionStorage.setItem('school_user', matchedAccount.username);
+            sessionStorage.setItem('school_name', matchedAccount.schoolName);
+            sessionStorage.setItem('school_zone', matchedAccount.zoneId);
+            sessionStorage.setItem(
+              'school_authority',
+              details?.secretary.name || `Secretary (${matchedAccount.schoolName})`
+            );
+          } else {
+            const isNoble = cleanUser === 'nobel.bbs';
+            sessionStorage.setItem('school_user', cleanUser);
+            sessionStorage.setItem(
+              'school_name',
+              isNoble ? 'Orissa Noble C.T. School' : 'Rajadhani School Of Education'
+            );
+            sessionStorage.setItem('school_zone', 'bhubaneswar');
+            sessionStorage.setItem(
+              'school_authority',
+              isNoble ? 'Santosh Kumar Behera' : 'Nirmal Kanta Mohanty'
+            );
+          }
         }
         router.push('/school-dashboard');
       }, 600);
     } else {
       setTimeout(() => {
         setLoading(false);
-        setError('Invalid credentials. Please verify your username and password.');
+        setError('Invalid credentials. Please verify your School Login ID and password.');
       }, 600);
     }
   };
