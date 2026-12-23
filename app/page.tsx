@@ -507,6 +507,50 @@ export default function HomePage() {
           </Link>
         </div>
       </section>
+
+      {/* ============ 11. OFFICIAL PAYMENT QR CODE ============ */}
+      <section className="section section--light" style={{ padding: '2.5rem 0' }}>
+        <div className="wrap" style={{ textAlign: 'center' }}>
+          <div
+            style={{
+              display: 'inline-block',
+              background: '#FFFFFF',
+              border: '2px solid #0B2545',
+              borderRadius: '16px',
+              padding: '1.5rem 1.75rem',
+              boxShadow: '0 8px 28px rgba(11, 37, 69, 0.08)',
+              maxWidth: '340px',
+              width: '100%',
+            }}
+          >
+            <h2
+              style={{
+                fontSize: '1.15rem',
+                fontWeight: 900,
+                color: '#0B2545',
+                margin: '0 0 1rem 0',
+                textTransform: 'uppercase',
+                letterSpacing: '0.04em',
+              }}
+            >
+              For Official Payment
+            </h2>
+            <img
+              src="/assets/img/aopstsma-dr-qr.jpg"
+              alt="AOPSTSMA Official Payment QR Code"
+              style={{
+                width: '100%',
+                maxWidth: '260px',
+                height: 'auto',
+                borderRadius: '10px',
+                border: '1.5px solid #E2E8F0',
+                display: 'block',
+                margin: '0 auto',
+              }}
+            />
+          </div>
+        </div>
+      </section>
     </>
   );
 }
