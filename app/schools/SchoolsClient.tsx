@@ -881,24 +881,47 @@ export default function SchoolsClient() {
                       minWidth: '250px',
                     }}
                   />
-                  {activeDetails.drFormPdf && (
-                    <a
-                      href={activeDetails.drFormPdf}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      style={{
-                        background: '#0B2545',
-                        color: '#FDE68A',
-                        fontWeight: 800,
-                        fontSize: '0.82rem',
-                        padding: '0.55rem 1rem',
-                        borderRadius: '8px',
-                        textDecoration: 'none',
-                        border: '1.5px solid #D97706',
-                      }}
-                    >
-                      📥 View / Download Official DR PDF
-                    </a>
+                  {activeDetails.batchDrPdfs ? (
+                    activeDetails.batchDrPdfs.map((b) => (
+                      <a
+                        key={b.pdf}
+                        href={b.pdf}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        style={{
+                          background: '#0B2545',
+                          color: '#FDE68A',
+                          fontWeight: 800,
+                          fontSize: '0.78rem',
+                          padding: '0.5rem 0.85rem',
+                          borderRadius: '8px',
+                          textDecoration: 'none',
+                          border: '1.5px solid #D97706',
+                        }}
+                      >
+                        📥 {b.label}
+                      </a>
+                    ))
+                  ) : (
+                    activeDetails.drFormPdf && (
+                      <a
+                        href={activeDetails.drFormPdf}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        style={{
+                          background: '#0B2545',
+                          color: '#FDE68A',
+                          fontWeight: 800,
+                          fontSize: '0.82rem',
+                          padding: '0.55rem 1rem',
+                          borderRadius: '8px',
+                          textDecoration: 'none',
+                          border: '1.5px solid #D97706',
+                        }}
+                      >
+                        📥 View / Download Official DR PDF
+                      </a>
+                    )
                   )}
                 </div>
               </div>
@@ -1478,24 +1501,47 @@ export default function SchoolsClient() {
                         minWidth: '220px',
                       }}
                     />
-                    {modalSchool.drFormPdf && (
-                      <a
-                        href={modalSchool.drFormPdf}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        style={{
-                          background: '#0B2545',
-                          color: '#FDE68A',
-                          fontWeight: 800,
-                          fontSize: '0.8rem',
-                          padding: '0.5rem 0.9rem',
-                          borderRadius: '8px',
-                          textDecoration: 'none',
-                          border: '1.5px solid #D97706',
-                        }}
-                      >
-                        📥 Open Official DR PDF
-                      </a>
+                    {modalSchool.batchDrPdfs ? (
+                      modalSchool.batchDrPdfs.map((b) => (
+                        <a
+                          key={b.pdf}
+                          href={b.pdf}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          style={{
+                            background: '#0B2545',
+                            color: '#FDE68A',
+                            fontWeight: 800,
+                            fontSize: '0.76rem',
+                            padding: '0.45rem 0.8rem',
+                            borderRadius: '8px',
+                            textDecoration: 'none',
+                            border: '1.5px solid #D97706',
+                          }}
+                        >
+                          📥 {b.label}
+                        </a>
+                      ))
+                    ) : (
+                      modalSchool.drFormPdf && (
+                        <a
+                          href={modalSchool.drFormPdf}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          style={{
+                            background: '#0B2545',
+                            color: '#FDE68A',
+                            fontWeight: 800,
+                            fontSize: '0.8rem',
+                            padding: '0.5rem 0.9rem',
+                            borderRadius: '8px',
+                            textDecoration: 'none',
+                            border: '1.5px solid #D97706',
+                          }}
+                        >
+                          📥 Open Official DR PDF
+                        </a>
+                      )
                     )}
                   </div>
                 </div>

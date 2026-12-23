@@ -3,6 +3,11 @@
    All Orissa Private Secondary Training Schools Management Association
    ============================================================ */
 
+import {
+  RAJADHANI_1990_92_CANDIDATES,
+  RAJADHANI_1991_93_CANDIDATES,
+} from '@/lib/data/rajadhani-dr';
+
 export interface ZoneOfficer {
   name: string;
   designation: string;
@@ -74,6 +79,7 @@ export interface SchoolFullDetails {
   batches: AcademicBatchInfo[];
   invigilators: CentreInvigilator[];
   drFormPdf?: string;
+  batchDrPdfs?: { label: string; pdf: string }[];
   drFormDate?: string;
   drExamYear?: string;
   candidates?: SchoolCandidateRecord[];
@@ -1183,6 +1189,17 @@ export function getSchoolFullDetails(school: School, fallbackIndex = 1): SchoolF
   const isRajadhani = school.name.toLowerCase().includes('rajadhani');
 
   if (isRajadhani) {
+    const allRajadhaniCandidates: SchoolCandidateRecord[] = [
+      ...RAJADHANI_1989_91_CANDIDATES,
+      ...RAJADHANI_1990_92_CANDIDATES.map((c, idx) => ({
+        ...c,
+        slNo: 163 + idx + 1,
+      })),
+      ...RAJADHANI_1991_93_CANDIDATES.map((c, idx) => ({
+        ...c,
+        slNo: 163 + 165 + idx + 1,
+      })),
+    ];
     return {
       schoolCode: 'SCH-BBS-01',
       slNo: sl,
@@ -1193,11 +1210,13 @@ export function getSchoolFullDetails(school: School, fallbackIndex = 1): SchoolF
       district: 'Khordha',
       address: {
         at: 'ICERT Bhawan, Plot No. 4971/8, V.S.S. Nagar',
-        po: 'V.S.S. Nagar',
+        po: 'Saheed Nagar',
         via: 'Bhubaneswar',
         circle: 'Khordha',
         educationalDistrict: 'Bhubaneswar',
         block: 'Bhubaneswar',
+        telegraphOffice: 'Saheed Nagar',
+        landline: '0674-2581927',
         atPo: 'At: ICERT Bhawan, Plot No. 4971/8, V.S.S. Nagar, Bhubaneswar-7',
         dist: 'Khordha',
         pin: '751007',
@@ -1206,7 +1225,7 @@ export function getSchoolFullDetails(school: School, fallbackIndex = 1): SchoolF
         name: 'Nirmal Kanta Mohanty',
         designation: 'Headmaster / Head of the Institution',
         idCardNo: 'AOP-HM-BBS-01',
-        phone: '+91 63709 87576',
+        phone: '0674-2581927 / +91 63709 87576',
         whatsapp: '916370987576',
         email: 'rajadhani.bbsr@aopstsma.in',
         photo: '/assets/img/secretary-avatar.svg',
@@ -1214,34 +1233,39 @@ export function getSchoolFullDetails(school: School, fallbackIndex = 1): SchoolF
       batches: [
         {
           order: '1st Batch',
-          batchLabel: '1989 - 1990 Batch (163 DR Candidates: 1989–91)',
-          session: '1989 - 1990 Batch',
-          remarks: '163 Verified Candidates in BSE Exam Form No. 29 (1989–91, ₹58,680/- Bank Drafts)',
+          batchLabel: '1989 - 1991 Batch (163 DR Candidates)',
+          session: '1989 - 1991 Batch',
+          remarks: '163 Verified Candidates in BSE Exam Form No. 29 (1989–91)',
         },
         {
           order: '2nd Batch',
-          batchLabel: '1990 - 1991 Batch (163 DR Candidates: 1989–91)',
-          session: '1990 - 1991 Batch',
-          remarks: '2-Year C.T. Training Batch (1989–91) — Verified under BSE Exam Form No. 29',
+          batchLabel: '1990 - 1992 Batch (165 DR Candidates)',
+          session: '1990 - 1992 Batch',
+          remarks: '165 Verified Candidates in BSE Exam Form No. 29 (1990–92)',
         },
         {
           order: '3rd Batch',
-          batchLabel: '1991 - 1992 Batch',
-          session: '1991 - 1992 Batch',
-          remarks: '3rd Recognized C.T. Training Batch (1991–1992)',
+          batchLabel: '1991 - 1993 Batch (217 DR Candidates)',
+          session: '1991 - 1993 Batch',
+          remarks: '217 Verified Candidates in BSE Exam Form No. 29 (1991–93)',
         },
         {
           order: 'Other Batch',
-          batchLabel: '1992 - 1993 Other Batch',
-          session: '1992 - 1993 Other Batch',
-          remarks: 'Subsequent & Additional Batch Records (1992–1993)',
+          batchLabel: 'Total Verified DR Roll (545 Candidates)',
+          session: '1989 - 1993 Combined',
+          remarks: 'Combined Descriptive Roll across 1989–91 (163), 1990–92 (165) & 1991–93 (217)',
         },
       ],
       invigilators: zone.centres || [],
       drFormPdf: '/assets/docs/rajadhani-school-dr-1989-91.pdf',
-      drFormDate: '14/08/2009',
-      drExamYear: '1989-91',
-      candidates: RAJADHANI_1989_91_CANDIDATES,
+      batchDrPdfs: [
+        { label: '1989–91 DR PDF (163)', pdf: '/assets/docs/rajadhani-school-dr-1989-91.pdf' },
+        { label: '1990–92 DR PDF (165)', pdf: '/assets/docs/rajadhani-school-dr-1990-92.pdf' },
+        { label: '1991–93 DR PDF (217)', pdf: '/assets/docs/rajadhani-school-dr-1991-93.pdf' },
+      ],
+      drFormDate: '03/09/2009',
+      drExamYear: '1989-93',
+      candidates: allRajadhaniCandidates,
     };
   }
 

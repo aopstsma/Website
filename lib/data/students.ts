@@ -3,6 +3,10 @@
    ============================================================ */
 
 import { ORISSA_NOBLE_CT_CANDIDATES, RAJADHANI_1989_91_CANDIDATES } from '@/lib/data/schools';
+import {
+  RAJADHANI_1990_92_CANDIDATES,
+  RAJADHANI_1991_93_CANDIDATES,
+} from '@/lib/data/rajadhani-dr';
 
 export interface StudentRecord {
   studentId: string;
@@ -82,6 +86,36 @@ export const INITIAL_STUDENTS: StudentRecord[] = [
     paymentStatus: 'Paid' as const,
     transactionId: `BSE-FORM29-1989-91-${c.rollLabel}`,
     paidAt: '14/08/2009',
+  })),
+  // All 165 Verified Candidates from Rajadhani School Of Education (BSE Exam Form No. 29 — 1990–92)
+  ...RAJADHANI_1990_92_CANDIDATES.map((c) => ({
+    studentId: `RAJ-1990-${String(c.slNo).padStart(3, '0')}`,
+    studentName: c.name,
+    mobileNumber: `98611${String(10000 + c.slNo).slice(-5)}`,
+    zoneId: 'bhubaneswar',
+    zoneName: 'Bhubaneswar Zone',
+    schoolId: 'SCH-BBS-01',
+    schoolName: 'Rajadhani School Of Education',
+    district: 'Khordha',
+    feeAmount: 2500,
+    paymentStatus: 'Paid' as const,
+    transactionId: `BSE-FORM29-1990-92-${c.rollLabel}`,
+    paidAt: '03/09/2009',
+  })),
+  // All 217 Verified Candidates from Rajadhani School Of Education (BSE Exam Form No. 29 — 1991–93)
+  ...RAJADHANI_1991_93_CANDIDATES.map((c) => ({
+    studentId: `RAJ-1991-${String(c.slNo).padStart(3, '0')}`,
+    studentName: c.name,
+    mobileNumber: `98612${String(10000 + c.slNo).slice(-5)}`,
+    zoneId: 'bhubaneswar',
+    zoneName: 'Bhubaneswar Zone',
+    schoolId: 'SCH-BBS-01',
+    schoolName: 'Rajadhani School Of Education',
+    district: 'Khordha',
+    feeAmount: 2500,
+    paymentStatus: 'Paid' as const,
+    transactionId: `BSE-FORM29-1991-93-${c.rollLabel}`,
+    paidAt: '03/09/2009',
   })),
   // All 115 Verified Candidates from Orissa Noble C.T. School (BSE Exam Form No. 29 — 2009)
   ...ORISSA_NOBLE_CT_CANDIDATES.map((c) => ({
