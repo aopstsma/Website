@@ -93,6 +93,12 @@ export default function AboutPage() {
               <p style={{ fontSize: '0.85rem', color: '#64748B', marginTop: '0.35rem', lineHeight: 1.5 }}>
                 Executive Leadership &amp; Board Liaison
               </p>
+              <a
+                href="tel:+919338234882"
+                style={{ fontSize: '0.85rem', fontWeight: 700, color: '#0B2545', textDecoration: 'none', marginTop: '0.35rem' }}
+              >
+                📞 +91 93382 34882
+              </a>
               <span style={{ fontSize: '0.78rem', color: '#94A3B8', marginTop: '0.5rem', borderTop: '1px solid #F1F5F9', paddingTop: '0.5rem', width: '100%' }}>
                 All Orissa Private Secondary Training Schools Management Association
               </span>
