@@ -968,7 +968,7 @@ export default function SchoolsClient() {
                           </td>
                           <td style={{ padding: '0.5rem 0.75rem', color: '#334155' }}>{c.listType}</td>
                           <td style={{ padding: '0.5rem 0.75rem', fontWeight: 700, color: '#0369A1' }}>
-                            Page {c.pageNo} of 7
+                            Page {c.pageNo}
                           </td>
                         </tr>
                       ))}
