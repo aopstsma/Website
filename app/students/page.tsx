@@ -4,7 +4,7 @@ import { useState, useMemo } from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
 import { ZONES, SCHOOLS, getZoneDetails, getSchoolFullDetails } from '@/lib/data/schools';
-import { INITIAL_STUDENTS, StudentRecord } from '@/lib/data/students';
+import { INITIAL_STUDENTS, StudentRecord, recordStudentPayment, mergePaidStudents } from '@/lib/data/students';
 import { INITIAL_VIDEOS, VideoClip } from '@/lib/data/videos';
 
 type PortalMode = 'new_flow' | 'existing_lookup';
@@ -230,6 +230,19 @@ export default function StudentPortalPage() {
       setRegistrationNumber(newRegNo);
       setTransactionId(newTxnId);
       setPaidTimestamp(nowStr);
+      recordStudentPayment({
+        studentId: newRegNo,
+        studentName: studentName.trim(),
+        mobileNumber: cleanMobile,
+        zoneId: selectedZone,
+        zoneName: currentZoneObj.name,
+        schoolId: currentSchoolDetails.schoolCode,
+        schoolName: selectedSchool,
+        district: currentSchoolDetails.district,
+        feeAmount: 2500,
+        transactionId: newTxnId,
+        paidAt: nowStr,
+      });
       if (typeof window !== 'undefined') {
         localStorage.setItem('aopstsma_student_reg', newRegNo);
       }
@@ -250,7 +263,7 @@ export default function StudentPortalPage() {
       return;
     }
 
-    const matched = INITIAL_STUDENTS.find(
+    const matched = mergePaidStudents(INITIAL_STUDENTS).find(
       (s) =>
         s.studentId.toUpperCase() === cleanId ||
         (cleanMob.length === 10 && s.mobileNumber.slice(-10) === cleanMob)

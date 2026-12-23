@@ -3,7 +3,7 @@
 import { useState, useEffect, useRef } from 'react';
 import { useRouter } from 'next/navigation';
 import Link from 'next/link';
-import { INITIAL_STUDENTS, StudentRecord } from '@/lib/data/students';
+import { INITIAL_STUDENTS, StudentRecord, mergePaidStudents } from '@/lib/data/students';
 
 export default function SchoolDashboardPage() {
   const router = useRouter();
@@ -64,14 +64,22 @@ export default function SchoolDashboardPage() {
       if (!u) {
         router.push('/school-login');
       } else {
+        const sName = sessionStorage.getItem('school_name') || u;
         setUser(u);
         setSchoolInfo({
-          name: sessionStorage.getItem('school_name') || u,
+          name: sName,
           zone: sessionStorage.getItem('school_zone') || 'bhubaneswar',
           authority: sessionStorage.getItem('school_authority') || 'Authorized Secretary',
           mobile: sessionStorage.getItem('school_mobile') || '',
           scan: sessionStorage.getItem('school_scan') || 'Verified Affiliation Document',
         });
+
+        const syncedAll = mergePaidStudents(INITIAL_STUDENTS);
+        setStudents(
+          u === 'admin'
+            ? syncedAll
+            : syncedAll.filter((s) => s.schoolName.toLowerCase() === sName.toLowerCase())
+        );
 
         // Load saved DR Deposit
         const savedDr = sessionStorage.getItem('school_dr_deposit_paid') || sessionStorage.getItem('school_affiliation_paid');
@@ -1035,7 +1043,7 @@ export default function SchoolDashboardPage() {
                     <td>{idx + 1}</td>
                     <td><code>{s.studentId}</code></td>
                     <td style={{ fontWeight: 700, color: '#0F172A' }}>{s.studentName}</td>
-                    <td>+91 {s.mobileNumber}</td>
+                    <td>{s.mobileNumber ? `+91 ${s.mobileNumber}` : '—'}</td>
                     <td>{s.zoneName}</td>
                     <td style={{ fontWeight: 700, color: '#B45309' }}>₹{s.feeAmount.toLocaleString('en-IN')}</td>
                     <td>

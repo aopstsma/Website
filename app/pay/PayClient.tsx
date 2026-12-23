@@ -4,6 +4,7 @@ import { useState } from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
 import { ZONES, SCHOOLS } from '@/lib/data/schools';
+import { recordStudentPayment } from '@/lib/data/students';
 
 interface StudentData {
   studentId?: string;
@@ -429,6 +430,20 @@ export default function PayClient() {
         } catch (e) {
           console.warn('Google Sheets sync notice:', e);
         }
+
+        recordStudentPayment({
+          studentId: verifiedStudent.studentId || `PAY-${Date.now().toString().slice(-6)}`,
+          studentName: verifiedStudent.studentName,
+          mobileNumber: verifiedStudent.mobileNumber,
+          zoneId: verifiedStudent.zoneId,
+          zoneName: verifiedStudent.zoneName,
+          schoolId: verifiedStudent.schoolId,
+          schoolName: verifiedStudent.schoolName,
+          district: verifiedStudent.district,
+          feeAmount: verifiedStudent.feeAmount,
+          transactionId: txnId,
+          paidAt,
+        });
 
         setPaymentProcessing(false);
         setPaidReceipt({

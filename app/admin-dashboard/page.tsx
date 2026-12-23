@@ -3,7 +3,7 @@
 import { useState, useEffect, useMemo } from 'react';
 import Link from 'next/link';
 import { ZONES, SCHOOLS, getSchoolFullDetails, DOCUMENTS } from '@/lib/data/schools';
-import { INITIAL_STUDENTS, StudentRecord } from '@/lib/data/students';
+import { INITIAL_STUDENTS, StudentRecord, mergePaidStudents } from '@/lib/data/students';
 import { INITIAL_VIDEOS, VideoClip, VideoAccessLevel } from '@/lib/data/videos';
 
 type AdminTab =
@@ -191,6 +191,7 @@ export default function AdminDashboardPage() {
 
   useEffect(() => {
     if (typeof window !== 'undefined') {
+      setStudents(mergePaidStudents(INITIAL_STUDENTS));
       const savedFee = localStorage.getItem('aopstsma_reg_fee');
       if (savedFee && !Number.isNaN(Number(savedFee))) {
         setRegistrationFee(Number(savedFee));
