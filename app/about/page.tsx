@@ -157,19 +157,30 @@ export default function AboutPage() {
               <span style={{ fontSize: '1.8rem' }}>🏛️</span>
               <div>
                 <span style={{ fontSize: '0.75rem', fontWeight: 800, color: '#D97706', letterSpacing: '0.08em', textTransform: 'uppercase' }}>
-                  CENTRAL HEADQUARTERS &middot; REGD. NO. 1422/80
+                  DARPAN ID: OR/2026/1255091 &middot; TRUST REGD. NO. 41082612277
                 </span>
                 <h3 style={{ fontSize: '1.35rem', color: '#0F172A', margin: '0.2rem 0 0' }}>
-                  Registered State Secretariat &amp; Office Address
+                  Registered Office &amp; Correspondence Address
                 </h3>
               </div>
             </div>
             <p style={{ fontSize: '0.95rem', color: '#334155', lineHeight: 1.7, margin: '0 0 1rem 0' }}>
-              The association operates throughout Odisha with its permanent statutory headquarters located at:
+              Registered as a Trust under <strong>The Indian Trusts Act, 1882</strong> (Sub-Registrar, Khordha, Odisha &middot; Date of Registration: <strong>05-10-2026</strong> &middot; DARPAN Registration: <strong>17-11-2026</strong>). Working Sectors: <strong>Education &amp; Literacy</strong> (Primary) &amp; <strong>Art &amp; Culture</strong> (Secondary).
             </p>
-            <div style={{ background: '#F8FAFC', borderLeft: '4px solid #D97706', padding: '1rem 1.25rem', borderRadius: '0 8px 8px 0', marginBottom: '1.25rem' }}>
-              <strong style={{ display: 'block', fontSize: '1.05rem', color: '#0B2545', marginBottom: '0.25rem' }}>
-                Plot No. 4971/8, V.S.S. Nagar, Bhubaneswar, Khordha, Odisha &ndash; 751010, India
+            <div style={{ background: '#F8FAFC', borderLeft: '4px solid #D97706', padding: '1rem 1.25rem', borderRadius: '0 8px 8px 0', marginBottom: '0.9rem' }}>
+              <small style={{ display: 'block', fontSize: '0.74rem', fontWeight: 800, color: '#D97706', textTransform: 'uppercase', marginBottom: '0.2rem' }}>
+                Registered Office Address
+              </small>
+              <strong style={{ display: 'block', fontSize: '1rem', color: '#0B2545', marginBottom: '0.2rem' }}>
+                Plot No-75/996, Road No 6A, Mahavir Nagar, Samantarapur, PO-Old Town, PS-Sree Lingaraj, Bhubaneswar (M.Corp.), Khordha, Odisha &ndash; 751002
+              </strong>
+            </div>
+            <div style={{ background: '#F8FAFC', borderLeft: '4px solid #1E40AF', padding: '1rem 1.25rem', borderRadius: '0 8px 8px 0', marginBottom: '1.25rem' }}>
+              <small style={{ display: 'block', fontSize: '0.74rem', fontWeight: 800, color: '#1E40AF', textTransform: 'uppercase', marginBottom: '0.2rem' }}>
+                Correspondence Office Address
+              </small>
+              <strong style={{ display: 'block', fontSize: '1rem', color: '#0B2545', marginBottom: '0.2rem' }}>
+                PL-4971/8, V.S.S. Nagar, Saheed Nagar, PO-Saheed Nagar, Dist-Khordha, Bhubaneswar (M.Corp.), Odisha &ndash; 751007
               </strong>
               <span style={{ fontSize: '0.85rem', color: '#64748B' }}>
                 Central legal cell, executive registry, and regional zone liaison office.

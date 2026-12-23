@@ -48,7 +48,7 @@ export default function SiteHeader() {
         <div className="wrap top-bar__inner">
           <div className="top-bar__left">
             <span className="top-bar__badge">APEX STATUTORY BODY</span>
-            <span className="top-bar__reg">Societies Regn. Act XXI of 1860 &middot; Regd. No. 1422/80</span>
+            <span className="top-bar__reg">The Indian Trusts Act, 1882 &middot; Regd. No. 41082612277 &middot; DARPAN ID: OR/2026/1255091</span>
             <span className="top-bar__divider">&bull;</span>
             <span className="top-bar__motto">ସ୍ୱୀକୃତି &bull; ସ୍ୱାୟତ୍ତତା &bull; ନ୍ୟାୟ (Estd. 1980)</span>
           </div>
@@ -80,7 +80,7 @@ export default function SiteHeader() {
                 <b>AOPSTSMA</b>
                 <span className="brand__badge">ESTD. 1980</span>
               </div>
-              <span className="brand__sub">Apex Statutory Management Body &middot; Regd. No. 1422/80</span>
+              <span className="brand__sub">DARPAN ID: OR/2026/1255091 &middot; Regd. No. 41082612277</span>
             </div>
           </Link>
 

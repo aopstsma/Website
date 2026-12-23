@@ -13,7 +13,7 @@ export const defaultMetadata: Metadata = {
     template: '%s | AOPSTSMA Official State Portal',
   },
   description:
-    'Official apex statutory portal of All Orissa Private Secondary Training Schools Management Association (Regd No. 1422/80). Representing 90 recognized member institutions across 5 administrative zones of Odisha. High Court precedent decrees, student fee verification, and government circulars.',
+    'Official apex statutory portal of All Orissa Private Secondary Training Schools Management Association (Regd No. 41082612277, DARPAN ID: OR/2026/1255091). Representing 90 recognized member institutions across 5 administrative zones of Odisha. High Court precedent decrees, student fee verification, and government circulars.',
   keywords: [
     'AOPSTSMA',
     'All Orissa Private Secondary Training Schools Management Association',
@@ -123,16 +123,16 @@ export const organizationSchema = {
   logo: `${BASE_URL}/assets/img/aopstsma-seal.jpg`,
   image: `${BASE_URL}/og-image.jpg`,
   foundingDate: '1980',
-  identifier: 'Regd. No. 1422/80',
-  registrationDate: '1980',
+  identifier: 'Regd. No. 41082612277 (DARPAN: OR/2026/1255091)',
+  registrationDate: '2026-10-05',
   description:
-    'Apex statutory management association representing 90 recognized private secondary training schools across 5 regional zones and 30 districts of Odisha under Societies Regn. Act XXI of 1860.',
+    'Registered Trust under The Indian Trusts Act, 1882 (Sub-Registrar, Khordha) representing 90 recognized private secondary training schools across 5 regional zones and 30 districts of Odisha.',
   address: {
     '@type': 'PostalAddress',
-    streetAddress: 'Plot No. 4971/8, V.S.S. Nagar',
+    streetAddress: 'Plot No-75/996, Road No 6A, Mahavir Nagar, Samantarapur, PO-Old Town',
     addressLocality: 'Bhubaneswar',
     addressRegion: 'Odisha',
-    postalCode: '751010',
+    postalCode: '751002',
     addressCountry: 'IN',
   },
   contactPoint: {
@@ -179,7 +179,7 @@ export const faqSchema = {
       name: 'What is AOPSTSMA?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'AOPSTSMA (All Orissa Private Secondary Training Schools Management Association) is the apex statutory state management body established in 1980 (Regd. No. 1422/80 under Societies Regn. Act XXI of 1860), representing 90 recognized private Secondary Training (C.T.) Schools across 5 regional zones and 30 districts of Odisha.',
+        text: 'AOPSTSMA (All Orissa Private Secondary Training Schools Management Association) is a registered Trust under The Indian Trusts Act, 1882 (Regd. No. 41082612277, NITI Aayog DARPAN ID: OR/2026/1255091), representing 90 recognized private Secondary Training (C.T.) Schools across 5 regional zones and 30 districts of Odisha.',
       },
     },
     {
@@ -211,7 +211,7 @@ export const faqSchema = {
       name: 'Where is the AOPSTSMA registered office located?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'The registered office and central headquarters of AOPSTSMA is located at Plot No. 4971/8, V.S.S. Nagar, Bhubaneswar, Khordha, Odisha — 751010, India. Contact: +91 63709 87576, Email: info@aopstsma.in.',
+        text: 'The registered office of AOPSTSMA is at Plot No-75/996, Road No 6A, Mahavir Nagar, Samantarapur, PO-Old Town, Bhubaneswar, Khordha, Odisha — 751002, and the correspondence office is at PL-4971/8, V.S.S. Nagar, PO-Saheed Nagar, Bhubaneswar, Khordha, Odisha — 751007. Contact: +91 63709 87576, Email: info@aopstsma.in.',
       },
     },
   ],

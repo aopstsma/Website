@@ -56,7 +56,7 @@ export default function SiteFooter() {
                     marginTop: '0.15rem',
                   }}
                 >
-                  Est. 1980 &middot; Regd. No. 1422/80
+                  DARPAN ID: OR/2026/1255091 &middot; Regd. No. 41082612277
                 </div>
               </div>
             </div>
@@ -81,7 +81,7 @@ export default function SiteFooter() {
                 fontWeight: 600,
               }}
             >
-              🏛️ Registered under Societies Registration Act XXI of 1860
+              🏛️ Registered Trust under The Indian Trusts Act, 1882 (Khordha) &middot; NITI Aayog DARPAN: OR/2026/1255091
             </div>
           </div>
 
@@ -136,7 +136,11 @@ export default function SiteFooter() {
                   <strong style={{ color: '#FDE68A', display: 'block', marginBottom: '0.15rem' }}>
                     Registered Office:
                   </strong>
-                  Plot No. 4971/8, V.S.S. Nagar, Bhubaneswar, Khordha, Odisha &ndash; 751010, India
+                  Plot No-75/996, Road No 6A, Mahavir Nagar, Samantarapur, Old Town, Bhubaneswar, Khordha &ndash; 751002
+                  <strong style={{ color: '#FDE68A', display: 'block', margin: '0.45rem 0 0.15rem' }}>
+                    Correspondence Office:
+                  </strong>
+                  PL-4971/8, V.S.S. Nagar, PO-Saheed Nagar, Bhubaneswar, Khordha, Odisha &ndash; 751007
                 </div>
               </div>
             </div>

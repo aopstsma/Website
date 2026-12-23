@@ -34,8 +34,8 @@ export default function HomePage() {
             <div style={{ display: 'flex', alignItems: 'center', gap: '0.65rem' }}>
               <span style={{ fontSize: '1.35rem', filter: 'drop-shadow(0 2px 4px rgba(0,0,0,0.3))' }}>🏛️</span>
               <div>
-                <b style={{ color: '#FDE68A', display: 'block', fontSize: '0.85rem', letterSpacing: '0.3px' }}>Societies Regd. No. 1422/80</b>
-                <small style={{ color: '#CBD5E1', fontSize: '0.74rem' }}>Govt. of Odisha Societies Act XXI of 1860 &middot; Estd. 1980</small>
+                <b style={{ color: '#FDE68A', display: 'block', fontSize: '0.85rem', letterSpacing: '0.3px' }}>Regd. No. 41082612277 &middot; DARPAN: OR/2026/1255091</b>
+                <small style={{ color: '#CBD5E1', fontSize: '0.74rem' }}>The Indian Trusts Act, 1882 &middot; Sub-Registrar, Khordha</small>
               </div>
             </div>
 
@@ -439,7 +439,7 @@ export default function HomePage() {
                   }}>
                     <span style={{ fontSize: '2.4rem' }}>🏛️</span>
                     <span style={{ fontSize: '0.65rem', fontWeight: 800, color: '#FDE68A', letterSpacing: '0.08em', marginTop: '0.2rem' }}>
-                      REGD. 1422/80
+                      REGD. 41082612277
                     </span>
                   </div>
                 </div>
@@ -467,8 +467,9 @@ export default function HomePage() {
                 </h3>
 
                 <p style={{ fontSize: '0.82rem', color: '#475569', marginTop: '0.4rem', lineHeight: 1.5 }}>
-                  <strong>Plot No. 4971/8, V.S.S. Nagar</strong><br />
-                  Bhubaneswar, Khordha, Odisha &ndash; 751010
+                  <strong>PL-4971/8, V.S.S. Nagar</strong><br />
+                  PO-Saheed Nagar, Bhubaneswar &ndash; 751007<br />
+                  <small style={{ color: '#64748B' }}>Regd: Plot 75/996, Mahavir Nagar &ndash; 751002</small>
                 </p>
               </div>
 
