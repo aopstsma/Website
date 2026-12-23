@@ -1090,12 +1090,12 @@ export function getSchoolFullDetails(school: School, fallbackIndex = 1): SchoolF
       },
       secretary: {
         name: 'Nirmal Kanta Mohanty',
-        designation: 'Headmaster / Head of the Institution',
+        designation: 'Secretary / Headmaster',
         idCardNo: 'AOP-HM-BBS-01',
         phone: '0674-2581927 / +91 63709 87576',
         whatsapp: '916370987576',
         email: 'rajadhani.bbsr@aopstsma.in',
-        photo: '/assets/img/secretary-avatar.svg',
+        photo: '/assets/img/president-nirmal-kanta-mohanty.jpg',
       },
       batches: [
         {

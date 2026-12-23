@@ -656,6 +656,11 @@ export default function SchoolsClient() {
             {/* LEFT CARD: SECRETARY */}
             <div className="czc-secretary-card">
               <div style={{ display: 'flex', alignItems: 'center', gap: '0.85rem' }}>
+                {activeDetails.secretary.photo && !activeDetails.secretary.photo.endsWith('.svg') && (
+                  <div className="czc-photo-box">
+                    <img src={activeDetails.secretary.photo} alt={activeDetails.secretary.name} />
+                  </div>
+                )}
                 <div>
                   <span className="czc-role-badge">School Head / Authority</span>
                   <h4 className="czc-officer-title" style={{ fontSize: '1.15rem' }}>
@@ -1376,6 +1381,11 @@ export default function SchoolsClient() {
               {/* Secretary */}
               <div className="czc-secretary-card">
                 <div style={{ display: 'flex', alignItems: 'center', gap: '0.85rem' }}>
+                  {modalSchool.secretary.photo && !modalSchool.secretary.photo.endsWith('.svg') && (
+                    <div className="czc-photo-box">
+                      <img src={modalSchool.secretary.photo} alt={modalSchool.secretary.name} />
+                    </div>
+                  )}
                   <div>
                     <span className="czc-role-badge">School Authority</span>
                     <h4 className="czc-officer-title">Secretary</h4>
