@@ -1102,7 +1102,7 @@ export function getSchoolFullDetails(school: School, fallbackIndex = 1): SchoolF
         phone: '0674-2397022 / +91 63709 87576',
         whatsapp: '916370987576',
         email: 'orissa.noble.ct@aopstsma.in',
-        photo: '/assets/img/secretary-avatar.svg',
+        photo: '/assets/img/secretary-alia-pradhan.jpg',
       },
       batches: [
         {
