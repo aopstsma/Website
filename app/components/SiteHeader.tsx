@@ -233,7 +233,7 @@ export default function SiteHeader() {
                     <div>
                       <div style={{ color: '#2563EB' }}>Student Portal</div>
                       <small style={{ color: '#64748B', fontWeight: 500, fontSize: '0.72rem', display: 'block' }}>
-                        Admit Card &amp; Free Regn.
+                        Registration &amp; Syllabus Portal
                       </small>
                     </div>
                   </Link>
