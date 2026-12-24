@@ -36,7 +36,7 @@ export default function StudentPortalPage() {
   const [transactionId, setTransactionId] = useState<string>('');
   const [paidTimestamp, setPaidTimestamp] = useState<string>('');
   const [showAdmitCardModal, setShowAdmitCardModal] = useState<boolean>(false);
-  const [showSyllabusViewer, setShowSyllabusViewer] = useState<boolean>(false);
+  const [showSyllabusViewer, setShowSyllabusViewer] = useState<boolean>(true);
 
   // Embedded Student Video Library State (Inside Student Portal)
   const [videoSearch, setVideoSearch] = useState<string>('');
