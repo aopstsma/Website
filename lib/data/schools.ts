@@ -7,6 +7,11 @@ import {
   RAJADHANI_1990_92_CANDIDATES,
   RAJADHANI_1991_93_CANDIDATES,
 } from '@/lib/data/rajadhani-dr';
+import {
+  ORISSA_NOBLE_1989_90_CANDIDATES,
+  ORISSA_NOBLE_1990_91_CANDIDATES,
+  ORISSA_NOBLE_1991_92_CANDIDATES,
+} from '@/lib/data/orissa-noble-dr';
 
 export interface ZoneOfficer {
   name: string;
@@ -1053,7 +1058,90 @@ export function getSchoolFullDetails(school: School, fallbackIndex = 1): SchoolF
   const prefix = ZONE_PREFIX_MAP[zone.id] || 'SCH';
   const schoolCode = school.code || `SCH-${prefix}-${String(sl).padStart(2, '0')}`;
 
+  const isOrissaNoble =
+    school.name.toLowerCase().includes('noble') || school.name.toLowerCase().includes('nobel');
   const isRajadhani = school.name.toLowerCase().includes('rajadhani');
+
+  if (isOrissaNoble) {
+    const allNobleCandidates: SchoolCandidateRecord[] = [
+      ...ORISSA_NOBLE_1989_90_CANDIDATES,
+      ...ORISSA_NOBLE_1990_91_CANDIDATES.map((c, idx) => ({
+        ...c,
+        slNo: 115 + idx + 1,
+      })),
+      ...ORISSA_NOBLE_1991_92_CANDIDATES.map((c, idx) => ({
+        ...c,
+        slNo: 115 + 120 + idx + 1,
+      })),
+    ];
+    return {
+      schoolCode: 'SCH-BBS-02',
+      slNo: sl,
+      name: 'Orissa Noble C.T. School',
+      zoneId: 'bhubaneswar',
+      zoneName: zone.fullTitle || 'Bhubaneswar Zone (BBS)',
+      zoneShortCode: zone.code || 'BZB-HQ',
+      district: 'Khurda',
+      address: {
+        at: 'Surya Nagar',
+        po: 'Surya Nagar',
+        via: 'Bhubaneswar',
+        circle: 'Khurda',
+        educationalDistrict: 'Bhubaneswar',
+        block: 'Bhubaneswar',
+        telegraphOffice: 'Bhubaneswar',
+        landline: '0674-2397022',
+        atPo: 'At: Surya Nagar, Post: Surya Nagar, Via: Bhubaneswar',
+        dist: 'Khurda',
+        pin: '751003',
+      },
+      secretary: {
+        name: 'Santosh Kumar Behera',
+        designation: 'Headmaster / Head of the Institution',
+        idCardNo: 'AOP-HM-BBS-02',
+        phone: '0674-2397022 / +91 63709 87576',
+        whatsapp: '916370987576',
+        email: 'orissa.noble.ct@aopstsma.in',
+        photo: '/assets/img/secretary-avatar.svg',
+      },
+      batches: [
+        {
+          order: '1st Batch',
+          batchLabel: '1989 - 1990 Batch (115 DR Candidates)',
+          session: '1989 - 1990 Batch',
+          remarks: '115 Verified Candidates (109 Regular + 06 Supplementary) in BSE Exam Form No. 29',
+        },
+        {
+          order: '2nd Batch',
+          batchLabel: '1990 - 1991 Batch (120 DR Candidates)',
+          session: '1990 - 1991 Batch',
+          remarks: '120 Verified Candidates in BSE Exam Form No. 29',
+        },
+        {
+          order: '3rd Batch',
+          batchLabel: '1991 - 1992 Batch (120 DR Candidates)',
+          session: '1991 - 1992 Batch',
+          remarks: '120 Verified Candidates in BSE Exam Form No. 29',
+        },
+        {
+          order: 'Other Batch',
+          batchLabel: 'Total Verified DR Roll (355 Candidates)',
+          session: '1989 - 1992 Combined',
+          remarks: 'Combined Descriptive Roll across 1989–90 (115), 1990–91 (120) & 1991–92 (120)',
+        },
+      ],
+      invigilators: zone.centres || [],
+      drFormPdf: '/assets/docs/orissa-noble-dr-1989-90.pdf',
+      batchDrPdfs: [
+        { label: '1989–90 DR PDF (115)', pdf: '/assets/docs/orissa-noble-dr-1989-90.pdf' },
+        { label: '1990–91 DR PDF (120)', pdf: '/assets/docs/orissa-noble-dr-1990-91.pdf' },
+        { label: '1991–92 DR PDF (120)', pdf: '/assets/docs/orissa-noble-dr-1991-92.pdf' },
+      ],
+      drFormDate: '22/06/2009',
+      drExamYear: '1989-92',
+      candidates: allNobleCandidates,
+    };
+  }
 
   if (isRajadhani) {
     const allRajadhaniCandidates: SchoolCandidateRecord[] = [

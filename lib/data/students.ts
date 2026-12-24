@@ -7,6 +7,11 @@ import {
   RAJADHANI_1990_92_CANDIDATES,
   RAJADHANI_1991_93_CANDIDATES,
 } from '@/lib/data/rajadhani-dr';
+import {
+  ORISSA_NOBLE_1989_90_CANDIDATES,
+  ORISSA_NOBLE_1990_91_CANDIDATES,
+  ORISSA_NOBLE_1991_92_CANDIDATES,
+} from '@/lib/data/orissa-noble-dr';
 
 export interface StudentRecord {
   studentId: string;
@@ -72,6 +77,45 @@ export const INITIAL_STUDENTS: StudentRecord[] = [
     schoolId: 'SCH-BBS-01',
     schoolName: 'Rajadhani School Of Education',
     district: 'Khordha',
+    feeAmount: 2500,
+    paymentStatus: 'Pending' as const,
+  })),
+  // All 115 Verified Candidates from Orissa Noble C.T. School (BSE Exam Form No. 29 — 1989–90)
+  ...ORISSA_NOBLE_1989_90_CANDIDATES.map((c) => ({
+    studentId: `NOBLE-1989-${String(c.slNo).padStart(3, '0')}`,
+    studentName: c.name,
+    mobileNumber: '',
+    zoneId: 'bhubaneswar',
+    zoneName: 'Bhubaneswar Zone',
+    schoolId: 'SCH-BBS-02',
+    schoolName: 'Orissa Noble C.T. School',
+    district: 'Khurda',
+    feeAmount: 2500,
+    paymentStatus: 'Pending' as const,
+  })),
+  // All 120 Verified Candidates from Orissa Noble C.T. School (BSE Exam Form No. 29 — 1990–91)
+  ...ORISSA_NOBLE_1990_91_CANDIDATES.map((c) => ({
+    studentId: `NOBLE-1990-${String(c.slNo).padStart(3, '0')}`,
+    studentName: c.name,
+    mobileNumber: '',
+    zoneId: 'bhubaneswar',
+    zoneName: 'Bhubaneswar Zone',
+    schoolId: 'SCH-BBS-02',
+    schoolName: 'Orissa Noble C.T. School',
+    district: 'Khurda',
+    feeAmount: 2500,
+    paymentStatus: 'Pending' as const,
+  })),
+  // All 120 Verified Candidates from Orissa Noble C.T. School (BSE Exam Form No. 29 — 1991–92)
+  ...ORISSA_NOBLE_1991_92_CANDIDATES.map((c) => ({
+    studentId: `NOBLE-1991-${String(c.slNo).padStart(3, '0')}`,
+    studentName: c.name,
+    mobileNumber: '',
+    zoneId: 'bhubaneswar',
+    zoneName: 'Bhubaneswar Zone',
+    schoolId: 'SCH-BBS-02',
+    schoolName: 'Orissa Noble C.T. School',
+    district: 'Khurda',
     feeAmount: 2500,
     paymentStatus: 'Pending' as const,
   })),

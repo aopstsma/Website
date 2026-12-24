@@ -586,6 +586,37 @@ export default function SchoolsClient() {
                 >
                   📄 View Rajadhani School Of Education (545 Candidates: 1989–93)
                 </button>
+
+                <button
+                  type="button"
+                  onClick={() => {
+                    const noble = SCHOOLS.find((s) =>
+                      s.name.toLowerCase().includes('noble')
+                    );
+                    if (noble) {
+                      setSelectedZone('bhubaneswar');
+                      setActiveSchool(noble);
+                      setActiveCentreIdx(0);
+                      setShowBatches(true);
+                    }
+                  }}
+                  style={{
+                    border: '2px solid #1E40AF',
+                    background: '#DBEAFE',
+                    color: '#1E3A8A',
+                    fontWeight: 900,
+                    fontSize: '0.8rem',
+                    padding: '0.5rem 0.95rem',
+                    borderRadius: '14px',
+                    cursor: 'pointer',
+                    maxWidth: '100%',
+                    whiteSpace: 'normal',
+                    textAlign: 'left',
+                    lineHeight: 1.35,
+                  }}
+                >
+                  📄 View Orissa Noble C.T. School (355 Candidates: 1989–92)
+                </button>
               </div>
             </div>
 
