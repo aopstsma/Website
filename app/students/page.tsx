@@ -36,6 +36,7 @@ export default function StudentPortalPage() {
   const [transactionId, setTransactionId] = useState<string>('');
   const [paidTimestamp, setPaidTimestamp] = useState<string>('');
   const [showAdmitCardModal, setShowAdmitCardModal] = useState<boolean>(false);
+  const [showSyllabusViewer, setShowSyllabusViewer] = useState<boolean>(false);
 
   // Embedded Student Video Library State (Inside Student Portal)
   const [videoSearch, setVideoSearch] = useState<string>('');
@@ -263,10 +264,29 @@ export default function StudentPortalPage() {
       return;
     }
 
+    const isDemoAuthorized =
+      (cleanId === 'AOP-BBS-2026-8633' && cleanMob === '7683868633') ||
+      (cleanId === 'AOP-BBS-2026-8633' && !cleanMob) ||
+      (!cleanId && cleanMob === '7683868633');
+
+    if (isDemoAuthorized) {
+      setSelectedZone('bhubaneswar');
+      setSelectedSchool('Rajadhani School Of Education');
+      setStudentName('Demo Paid Student');
+      setMobileNumber('7683868633');
+      setRegistrationNumber('AOP-BBS-2026-8633');
+      setTransactionId('TXN-DEMO-8633');
+      setPaidTimestamp('Verified Paid Access');
+      setMode('new_flow');
+      setStep('benefits');
+      return;
+    }
+
     const matched = mergePaidStudents(INITIAL_STUDENTS).find(
       (s) =>
-        s.studentId.toUpperCase() === cleanId ||
-        (cleanMob.length === 10 && s.mobileNumber.slice(-10) === cleanMob)
+        s.paymentStatus === 'Paid' &&
+        (s.studentId.toUpperCase() === cleanId ||
+          (cleanMob.length === 10 && s.mobileNumber.slice(-10) === cleanMob))
     );
 
     if (matched) {
@@ -277,20 +297,11 @@ export default function StudentPortalPage() {
       setMobileNumber(matched.mobileNumber);
       setRegistrationNumber(matched.studentId);
       setTransactionId(matched.transactionId || `TXN-VERIFIED-${matched.studentId.slice(-4)}`);
-      setPaidTimestamp('Verified Record');
-      setMode('new_flow');
-      setStep('benefits');
-    } else if (cleanId.startsWith('AOP-') || cleanMob.length === 10) {
-      // Allow any AOP-* Registration Number to open benefits
-      setStudentName(studentName || 'Verified Candidate');
-      setMobileNumber(cleanMob || '9861012345');
-      setRegistrationNumber(cleanId || `AOP-REG-2026-${cleanMob.slice(-4)}`);
-      setTransactionId(`TXN-VERIFIED-${Date.now().toString().slice(-6)}`);
-      setPaidTimestamp('Verified Registration');
+      setPaidTimestamp(matched.paidAt || 'Verified Paid Record');
       setMode('new_flow');
       setStep('benefits');
     } else {
-      setError('No record found. Please complete the Student Portal Registration flow.');
+      setError('No verified paid registration found. Please complete Student Registration & Fee Payment first.');
     }
   };
 
@@ -1299,7 +1310,7 @@ export default function StudentPortalPage() {
                     </Link>
                   </div>
 
-                  {/* Benefit 3: 45-Page State Syllabus */}
+                  {/* Benefit 3: Official C.T. State Syllabus PDF */}
                   <div
                     style={{
                       background: '#F8FAFC',
@@ -1310,14 +1321,29 @@ export default function StudentPortalPage() {
                   >
                     <div style={{ fontSize: '1.5rem', marginBottom: '0.35rem' }}>📘</div>
                     <h4 style={{ fontSize: '1rem', fontWeight: 800, color: '#0B2545', marginBottom: '0.35rem' }}>
-                      3. 45-Page Official State Syllabus &amp; Online Classes
+                      3. Official C.T. State Syllabus (37 Pages PDF)
                     </h4>
                     <p style={{ fontSize: '0.83rem', color: '#475569', marginBottom: '0.75rem' }}>
-                      Complete 2-Year Certified Teacher (C.T.) curriculum, online instructional modules, and sample question bank.
+                      Complete Certified Teacher (C.T.) official syllabus, course structure, and subject-wise curriculum unlocked for paid students.
                     </p>
-                    <Link href="/achievements" className="school-click-here-btn">
-                      View Syllabus &amp; Classes &rarr;
-                    </Link>
+                    <div style={{ display: 'flex', gap: '0.5rem', flexWrap: 'wrap' }}>
+                      <button
+                        type="button"
+                        onClick={() => setShowSyllabusViewer((prev) => !prev)}
+                        className="school-click-here-btn"
+                      >
+                        {showSyllabusViewer ? 'Hide Syllabus PDF' : '📘 Read Syllabus Inside Portal'}
+                      </button>
+                      <a
+                        href="/assets/docs/ct-official-syllabus.pdf"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="school-click-here-btn"
+                        style={{ background: '#059669' }}
+                      >
+                        📥 Download PDF
+                      </a>
+                    </div>
                   </div>
 
                   {/* Benefit 4: High Court & Supreme Court Legal Protection */}
@@ -1363,6 +1389,85 @@ export default function StudentPortalPage() {
                   </div>
                 </div>
               </div>
+
+              {/* 2A. EMBEDDED OFFICIAL SYLLABUS PDF VIEWER (ONLY FOR PAID STUDENTS) */}
+              {showSyllabusViewer && (
+                <div
+                  className="no-print"
+                  style={{
+                    background: '#FFFFFF',
+                    border: '2px solid #059669',
+                    borderRadius: '16px',
+                    padding: '1.35rem',
+                    boxShadow: '0 10px 28px rgba(5,150,105,0.1)',
+                    marginBottom: '1.75rem',
+                  }}
+                >
+                  <div
+                    style={{
+                      display: 'flex',
+                      justifyContent: 'space-between',
+                      alignItems: 'center',
+                      flexWrap: 'wrap',
+                      gap: '0.75rem',
+                      marginBottom: '1rem',
+                    }}
+                  >
+                    <div>
+                      <span
+                        style={{
+                          display: 'inline-block',
+                          background: '#D1FAE5',
+                          color: '#065F46',
+                          fontSize: '0.72rem',
+                          fontWeight: 900,
+                          padding: '0.2rem 0.7rem',
+                          borderRadius: '999px',
+                        }}
+                      >
+                        🔓 UNLOCKED FOR {registrationNumber}
+                      </span>
+                      <h3 style={{ fontSize: '1.25rem', color: '#0B2545', margin: '0.3rem 0 0', fontWeight: 900 }}>
+                        📘 Official C.T. Course Syllabus (37 Pages)
+                      </h3>
+                    </div>
+                    <div style={{ display: 'flex', gap: '0.5rem' }}>
+                      <a
+                        href="/assets/docs/ct-official-syllabus.pdf"
+                        download="AOPSTSMA-CT-Syllabus.pdf"
+                        className="school-click-here-btn"
+                        style={{ background: '#059669' }}
+                      >
+                        📥 Download Syllabus PDF
+                      </a>
+                      <button
+                        type="button"
+                        onClick={() => setShowSyllabusViewer(false)}
+                        style={{
+                          background: '#F1F5F9',
+                          border: '1px solid #CBD5E1',
+                          borderRadius: '8px',
+                          padding: '0.4rem 0.8rem',
+                          fontWeight: 800,
+                          cursor: 'pointer',
+                        }}
+                      >
+                        ✕ Close
+                      </button>
+                    </div>
+                  </div>
+                  <iframe
+                    src="/assets/docs/ct-official-syllabus.pdf"
+                    title="Official C.T. State Syllabus PDF"
+                    style={{
+                      width: '100%',
+                      height: '620px',
+                      border: '1px solid #CBD5E1',
+                      borderRadius: '10px',
+                    }}
+                  />
+                </div>
+              )}
 
               {/* 2B. EMBEDDED UNLOCKED STUDENT VIDEO LIBRARY (INSIDE STUDENT PORTAL) */}
               <div
