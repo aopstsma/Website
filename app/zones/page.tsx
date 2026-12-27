@@ -54,7 +54,7 @@ export default function ZonesPage() {
                     )}
                   </div>
                   <p className="zone-card__dist">{z.districts}</p>
-                  {z.president && z.adminOfficer && (
+                  {z.president && (
                     <div style={{
                       fontSize: '0.78rem',
                       color: '#334155',
@@ -66,7 +66,7 @@ export default function ZonesPage() {
                       lineHeight: 1.5,
                     }}>
                       <div>👤 <strong>President:</strong> {z.president.name}</div>
-                      <div>📋 <strong>Admin Officer:</strong> {z.adminOfficer.name}</div>
+                      {z.adminOfficer && <div>📋 <strong>Admin Officer:</strong> {z.adminOfficer.name}</div>}
                       <div>🏛️ <strong>Centres:</strong> {z.centres?.length || 1} Exam {z.centres?.length === 1 ? 'Centre' : 'Centres'}</div>
                     </div>
                   )}

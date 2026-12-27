@@ -404,53 +404,55 @@ export default function SchoolsClient() {
                 </div>
               </div>
 
-              {/* ADMINISTRATIVE OFFICER BOX */}
-              <div className="czc-officer-card czc-officer-card--admin">
-                <div style={{ display: 'flex', alignItems: 'center', gap: '0.85rem' }}>
-                  <div>
-                    <span className="czc-role-badge">Zonal Administration</span>
-                    <h3 className="czc-officer-title">Administrative Officer</h3>
+              {/* ADMINISTRATIVE OFFICER BOX (Hidden when zone has no Administrative Officer, e.g. Bhubaneswar Zone) */}
+              {activeZoneObj.adminOfficer && (
+                <div className="czc-officer-card czc-officer-card--admin">
+                  <div style={{ display: 'flex', alignItems: 'center', gap: '0.85rem' }}>
+                    <div>
+                      <span className="czc-role-badge">Zonal Administration</span>
+                      <h3 className="czc-officer-title">Administrative Officer</h3>
+                    </div>
                   </div>
-                </div>
 
-                <div
-                  style={{
-                    background: '#FFFFFF',
-                    border: '1px solid #FDBA74',
-                    borderRadius: '8px',
-                    padding: '0.65rem 0.8rem',
-                    fontSize: '0.83rem',
-                    lineHeight: 1.65,
-                  }}
-                >
-                  <div>
-                    &ndash; <strong>Name:</strong> {activeZoneObj.adminOfficer?.name}
-                  </div>
-                  <div>
-                    &ndash; <strong>Designation:</strong> {activeZoneObj.adminOfficer?.designation}
-                  </div>
-                  <div>
-                    &ndash; <strong>Mobile:</strong>{' '}
-                    <a
-                      href={`tel:${(activeZoneObj.adminOfficer?.phone || '+916370987576').replace(/\s+/g, '')}`}
-                      style={{ color: '#0B2545', fontWeight: 700 }}
-                    >
-                      {activeZoneObj.adminOfficer?.phone}
-                    </a>
-                  </div>
-                  <div>
-                    &ndash; <strong>Whatsapp:</strong>{' '}
-                    <a
-                      href={`https://wa.me/${activeZoneObj.adminOfficer?.whatsapp || '916370987576'}`}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      style={{ color: '#15803D', fontWeight: 800, textDecoration: 'underline' }}
-                    >
-                      Chat on WhatsApp ({activeZoneObj.adminOfficer?.phone})
-                    </a>
+                  <div
+                    style={{
+                      background: '#FFFFFF',
+                      border: '1px solid #FDBA74',
+                      borderRadius: '8px',
+                      padding: '0.65rem 0.8rem',
+                      fontSize: '0.83rem',
+                      lineHeight: 1.65,
+                    }}
+                  >
+                    <div>
+                      &ndash; <strong>Name:</strong> {activeZoneObj.adminOfficer.name}
+                    </div>
+                    <div>
+                      &ndash; <strong>Designation:</strong> {activeZoneObj.adminOfficer.designation}
+                    </div>
+                    <div>
+                      &ndash; <strong>Mobile:</strong>{' '}
+                      <a
+                        href={`tel:${(activeZoneObj.adminOfficer.phone || '+916370987576').replace(/\s+/g, '')}`}
+                        style={{ color: '#0B2545', fontWeight: 700 }}
+                      >
+                        {activeZoneObj.adminOfficer.phone}
+                      </a>
+                    </div>
+                    <div>
+                      &ndash; <strong>Whatsapp:</strong>{' '}
+                      <a
+                        href={`https://wa.me/${activeZoneObj.adminOfficer.whatsapp || '916370987576'}`}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        style={{ color: '#15803D', fontWeight: 800, textDecoration: 'underline' }}
+                      >
+                        Chat on WhatsApp ({activeZoneObj.adminOfficer.phone})
+                      </a>
+                    </div>
                   </div>
                 </div>
-              </div>
+              )}
             </div>
           </div>
         </div>
@@ -695,7 +697,7 @@ export default function SchoolsClient() {
                 <div>
                   <span className="czc-role-badge">School Head / Authority</span>
                   <h4 className="czc-officer-title" style={{ fontSize: '1.15rem' }}>
-                    Secretary
+                    {activeDetails.secretary.designation === 'President' ? 'President' : 'Secretary'}
                   </h4>
                   <small style={{ color: '#6B21A8', fontWeight: 700 }}>
                     ID: {activeDetails.secretary.idCardNo}
@@ -824,34 +826,16 @@ export default function SchoolsClient() {
                   }}
                 >
                   <div>
-                    &ndash; <strong>Name:</strong> {currentInvigilator.name}
+                    &ndash; <strong>Name:</strong> xxxxxxxxxx
                   </div>
                   <div>
-                    &ndash; <strong>Designation:</strong> {currentInvigilator.designation}
+                    &ndash; <strong>Designation:</strong> xxxxxxxxxx
                   </div>
                   <div>
-                    &ndash; <strong>Mobile:</strong>{' '}
-                    <a
-                      href={`tel:${currentInvigilator.phone.replace(/\s+/g, '')}`}
-                      style={{ color: '#0B2545', fontWeight: 800 }}
-                    >
-                      {currentInvigilator.phone}
-                    </a>{' '}
-                    &middot;{' '}
-                    <a
-                      href={`https://wa.me/${currentInvigilator.whatsapp}`}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      style={{ color: '#15803D', fontWeight: 800, textDecoration: 'underline' }}
-                    >
-                      WhatsApp
-                    </a>
+                    &ndash; <strong>Mobile:</strong> xxxxxxxxxx
                   </div>
                   <div>
-                    &ndash; <strong>Center:</strong>{' '}
-                    <span style={{ color: '#9D174D', fontWeight: 800 }}>
-                      {currentInvigilator.centreName}
-                    </span>
+                    &ndash; <strong>Center:</strong> xxxxxxxxxx
                   </div>
                 </div>
               )}
@@ -1419,7 +1403,9 @@ export default function SchoolsClient() {
                   )}
                   <div>
                     <span className="czc-role-badge">School Authority</span>
-                    <h4 className="czc-officer-title">Secretary</h4>
+                    <h4 className="czc-officer-title">
+                      {modalSchool.secretary.designation === 'President' ? 'President' : 'Secretary'}
+                    </h4>
                   </div>
                 </div>
                 <div
@@ -1468,24 +1454,21 @@ export default function SchoolsClient() {
                     <h4 className="czc-officer-title">Invigilator</h4>
                   </div>
                 </div>
-                {modalSchool.invigilators.map((inv) => (
-                  <div
-                    key={inv.idCardNo}
-                    style={{
-                      background: '#FFFFFF',
-                      border: '1px solid #F472B6',
-                      borderRadius: '8px',
-                      padding: '0.65rem 0.85rem',
-                      fontSize: '0.84rem',
-                      lineHeight: 1.65,
-                    }}
-                  >
-                    <div>&ndash; <strong>Name:</strong> {inv.name}</div>
-                    <div>&ndash; <strong>Designation:</strong> {inv.designation}</div>
-                    <div>&ndash; <strong>Mobile:</strong> {inv.phone}</div>
-                    <div>&ndash; <strong>Center:</strong> {inv.centreName}</div>
-                  </div>
-                ))}
+                <div
+                  style={{
+                    background: '#FFFFFF',
+                    border: '1px solid #F472B6',
+                    borderRadius: '8px',
+                    padding: '0.65rem 0.85rem',
+                    fontSize: '0.84rem',
+                    lineHeight: 1.65,
+                  }}
+                >
+                  <div>&ndash; <strong>Name:</strong> xxxxxxxxxx</div>
+                  <div>&ndash; <strong>Designation:</strong> xxxxxxxxxx</div>
+                  <div>&ndash; <strong>Mobile:</strong> xxxxxxxxxx</div>
+                  <div>&ndash; <strong>Center:</strong> xxxxxxxxxx</div>
+                </div>
               </div>
             </div>
 

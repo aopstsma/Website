@@ -290,16 +290,6 @@ export const ZONES: Zone[] = [
       photo: '/assets/img/president-nirmal-kanta-mohanty.jpg',
       reportsTo: 'Reports to Association (AOPSTSMA State HQ)'
     },
-    adminOfficer: {
-      name: 'Alia Pradhan',
-      designation: 'Administrative Officer (Bhubaneswar Zone)',
-      subRole: 'Name Incharge Officer',
-      idCardNo: 'AOP-BBS-AO-01',
-      phone: '+91 63709 87576',
-      whatsapp: '916370987576',
-      photo: '/assets/img/secretary-alia-pradhan.jpg',
-      reportsTo: 'Reports to President (Bhubaneswar Zone)'
-    },
     centres: [
       {
         centreNo: 1,
@@ -1097,7 +1087,7 @@ export function getSchoolFullDetails(school: School, fallbackIndex = 1): SchoolF
       },
       secretary: {
         name: 'Santosh Kumar Behera',
-        designation: 'Headmaster / Head of the Institution',
+        designation: 'President',
         idCardNo: 'AOP-HM-BBS-02',
         phone: '0674-2397022 / +91 63709 87576',
         whatsapp: '916370987576',
