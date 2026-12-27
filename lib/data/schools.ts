@@ -290,6 +290,16 @@ export const ZONES: Zone[] = [
       photo: '/assets/img/president-nirmal-kanta-mohanty.jpg',
       reportsTo: 'Reports to Association (AOPSTSMA State HQ)'
     },
+    adminOfficer: {
+      name: 'Alia Pradhan',
+      designation: 'Head Zonal Secretary',
+      subRole: 'Head Zonal Secretary',
+      idCardNo: 'AOP-BBS-AO-01',
+      phone: '+91 63709 87576',
+      whatsapp: '916370987576',
+      photo: '/assets/img/secretary-alia-pradhan.jpg',
+      reportsTo: 'Reports to President (Bhubaneswar Zone)'
+    },
     centres: [
       {
         centreNo: 1,

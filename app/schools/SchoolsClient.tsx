@@ -410,7 +410,11 @@ export default function SchoolsClient() {
                   <div style={{ display: 'flex', alignItems: 'center', gap: '0.85rem' }}>
                     <div>
                       <span className="czc-role-badge">Zonal Administration</span>
-                      <h3 className="czc-officer-title">Administrative Officer</h3>
+                      <h3 className="czc-officer-title">
+                        {activeZoneObj.adminOfficer.designation === 'Head Zonal Secretary'
+                          ? 'Head Zonal Secretary'
+                          : 'Administrative Officer'}
+                      </h3>
                     </div>
                   </div>
 
