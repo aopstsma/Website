@@ -15,7 +15,7 @@ export default function SchoolLoginPage() {
   // DR OTP Form State
   const [selectedZone, setSelectedZone] = useState<string>('bhubaneswar');
   const [selectedSchool, setSelectedSchool] = useState<string>('Orissa Noble C.T. School');
-  const [authorityName, setAuthorityName] = useState<string>('Santosh Kumar Behera');
+  const [authorityName, setAuthorityName] = useState<string>('Alia Pradhan');
   const [mobileNumber, setMobileNumber] = useState<string>('');
   const [scannedFileName, setScannedFileName] = useState<string | null>(null);
   const [otpStep, setOtpStep] = useState<'details' | 'verify'>('details');
@@ -224,7 +224,7 @@ export default function SchoolLoginPage() {
             sessionStorage.setItem('school_zone', 'bhubaneswar');
             sessionStorage.setItem(
               'school_authority',
-              isNoble ? 'Santosh Kumar Behera' : 'Nirmal Kanta Mohanty'
+              isNoble ? 'Alia Pradhan' : 'Nirmal Kanta Mohanty'
             );
           }
         }
@@ -559,7 +559,7 @@ export default function SchoolLoginPage() {
                     <input
                       type="text"
                       id="authorityName"
-                      placeholder="e.g. Santosh Kumar Behera / Headmaster"
+                      placeholder="e.g. Alia Pradhan / President"
                       value={authorityName}
                       onChange={(e) => setAuthorityName(e.target.value)}
                       required

@@ -436,7 +436,7 @@ export const SCHOOLS: School[] = [
     district: 'Khurda',
     atPo: 'At: Surya Nagar, Post: Surya Nagar, Via: Bhubaneswar',
     pin: '751003',
-    secretaryName: 'Santosh Kumar Behera (Headmaster)',
+    secretaryName: 'Alia Pradhan (President)',
     secretaryPhone: '0674-2397022',
     email: 'orissa.noble.ct@aopstsma.in',
   },
@@ -1096,7 +1096,7 @@ export function getSchoolFullDetails(school: School, fallbackIndex = 1): SchoolF
         pin: '751003',
       },
       secretary: {
-        name: 'Santosh Kumar Behera',
+        name: 'Alia Pradhan',
         designation: 'President',
         idCardNo: 'AOP-HM-BBS-02',
         phone: '0674-2397022 / +91 63709 87576',
