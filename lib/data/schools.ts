@@ -215,7 +215,7 @@ export const ZONES: Zone[] = [
     status: 'High Court Jurisdiction (24 Institutions)',
     email: 'czc.cuttack@aopstsma.in',
     president: {
-      name: 'Nirmal Kanta Mohanty',
+      name: 'President (Cuttack Zone)',
       designation: 'President (Central Zone Cuttack)',
       subRole: 'Incharge Additional President',
       idCardNo: 'AOP-CZC-PRES-01',
@@ -281,7 +281,7 @@ export const ZONES: Zone[] = [
     status: 'Central Command & Secretariat (15 Institutions)',
     email: 'bbsr.zone@aopstsma.in',
     president: {
-      name: 'Nirmal Kanta Mohanty',
+      name: 'President (Bhubaneswar Zone)',
       designation: 'President (Bhubaneswar Zone)',
       subRole: 'Incharge Additional President',
       idCardNo: 'AOP-BBS-PRES-01',

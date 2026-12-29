@@ -66,7 +66,11 @@ export default function ZonesPage() {
                       lineHeight: 1.5,
                     }}>
                       <div>👤 <strong>President:</strong> {z.president.name}</div>
-                      {z.adminOfficer && <div>📋 <strong>Admin Officer:</strong> {z.adminOfficer.name}</div>}
+                      {z.adminOfficer && (
+                        <div>
+                          📋 <strong>{z.adminOfficer.designation === 'Head Zonal Secretary' ? 'Head Zonal Secretary' : 'Admin Officer'}:</strong> {z.adminOfficer.name}
+                        </div>
+                      )}
                       <div>🏛️ <strong>Centres:</strong> {z.centres?.length || 1} Exam {z.centres?.length === 1 ? 'Centre' : 'Centres'}</div>
                     </div>
                   )}
