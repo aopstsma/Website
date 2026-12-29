@@ -149,7 +149,7 @@ export const ZONES: Zone[] = [
     status: 'Active Registered Zone (40 Institutions)',
     email: 'baleswar.zone@aopstsma.in',
     president: {
-      name: 'President (Baleswar Zone)',
+      name: 'xxxxxxxxxx',
       designation: 'President (Baleswar Zone)',
       subRole: 'Incharge Additional President',
       idCardNo: 'AOP-BZB-PRES-01',
@@ -159,7 +159,7 @@ export const ZONES: Zone[] = [
       reportsTo: 'Reports to Association (AOPSTSMA State HQ)'
     },
     adminOfficer: {
-      name: 'Administrative Officer (Baleswar Zone)',
+      name: 'xxxxxxxxxx',
       designation: 'Administrative Officer',
       subRole: 'Name Incharge Officer',
       idCardNo: 'AOP-BZB-AO-01',
@@ -215,7 +215,7 @@ export const ZONES: Zone[] = [
     status: 'High Court Jurisdiction (24 Institutions)',
     email: 'czc.cuttack@aopstsma.in',
     president: {
-      name: 'President (Cuttack Zone)',
+      name: 'xxxxxxxxxx',
       designation: 'President (Central Zone Cuttack)',
       subRole: 'Incharge Additional President',
       idCardNo: 'AOP-CZC-PRES-01',
@@ -225,7 +225,7 @@ export const ZONES: Zone[] = [
       reportsTo: 'Reports to Association (AOPSTSMA State HQ)'
     },
     adminOfficer: {
-      name: 'Administrative Officer (CZC)',
+      name: 'xxxxxxxxxx',
       designation: 'Administrative Officer (Central Zone Cuttack)',
       subRole: 'Name Incharge Officer',
       idCardNo: 'AOP-CZC-AO-01',
@@ -281,7 +281,7 @@ export const ZONES: Zone[] = [
     status: 'Central Command & Secretariat (15 Institutions)',
     email: 'bbsr.zone@aopstsma.in',
     president: {
-      name: 'President (Bhubaneswar Zone)',
+      name: 'xxxxxxxxxx',
       designation: 'President (Bhubaneswar Zone)',
       subRole: 'Incharge Additional President',
       idCardNo: 'AOP-BBS-PRES-01',
@@ -291,13 +291,13 @@ export const ZONES: Zone[] = [
       reportsTo: 'Reports to Association (AOPSTSMA State HQ)'
     },
     adminOfficer: {
-      name: 'Alia Pradhan',
+      name: 'xxxxxxxxxx',
       designation: 'Head Zonal Secretary',
       subRole: 'Head Zonal Secretary',
       idCardNo: 'AOP-BBS-AO-01',
       phone: '+91 63709 87576',
       whatsapp: '916370987576',
-      photo: '/assets/img/secretary-alia-pradhan.jpg',
+      photo: '/assets/img/secretary-avatar.svg',
       reportsTo: 'Reports to President (Bhubaneswar Zone)'
     },
     centres: [
@@ -336,7 +336,7 @@ export const ZONES: Zone[] = [
     status: 'Western Educational Division (9 Institutions)',
     email: 'sambalpur.zone@aopstsma.in',
     president: {
-      name: 'President (Sambalpur Zone)',
+      name: 'xxxxxxxxxx',
       designation: 'President (Sambalpur Zone)',
       subRole: 'Incharge Additional President',
       idCardNo: 'AOP-SZS-PRES-01',
@@ -346,7 +346,7 @@ export const ZONES: Zone[] = [
       reportsTo: 'Reports to Association (AOPSTSMA State HQ)'
     },
     adminOfficer: {
-      name: 'Administrative Officer (Sambalpur Zone)',
+      name: 'xxxxxxxxxx',
       designation: 'Administrative Officer',
       subRole: 'Name Incharge Officer',
       idCardNo: 'AOP-SZS-AO-01',
@@ -391,7 +391,7 @@ export const ZONES: Zone[] = [
     status: 'Southern Regional Registry (2 Institutions)',
     email: 'berhampur.zone@aopstsma.in',
     president: {
-      name: 'President (Berhampur Zone)',
+      name: 'xxxxxxxxxx',
       designation: 'President (Berhampur Zone)',
       subRole: 'Incharge Additional President',
       idCardNo: 'AOP-BZG-PRES-01',
@@ -401,7 +401,7 @@ export const ZONES: Zone[] = [
       reportsTo: 'Reports to Association (AOPSTSMA State HQ)'
     },
     adminOfficer: {
-      name: 'Administrative Officer (Berhampur Zone)',
+      name: 'xxxxxxxxxx',
       designation: 'Administrative Officer',
       subRole: 'Name Incharge Officer',
       idCardNo: 'AOP-BZG-AO-01',
@@ -436,7 +436,7 @@ export const SCHOOLS: School[] = [
     district: 'Khurda',
     atPo: 'At: Surya Nagar, Post: Surya Nagar, Via: Bhubaneswar',
     pin: '751003',
-    secretaryName: 'Alia Pradhan (President)',
+    secretaryName: 'xxxxxxxxxx',
     secretaryPhone: '0674-2397022',
     email: 'orissa.noble.ct@aopstsma.in',
   },
@@ -1096,13 +1096,13 @@ export function getSchoolFullDetails(school: School, fallbackIndex = 1): SchoolF
         pin: '751003',
       },
       secretary: {
-        name: 'Alia Pradhan',
+        name: 'xxxxxxxxxx',
         designation: 'President',
         idCardNo: 'AOP-HM-BBS-02',
         phone: '0674-2397022 / +91 63709 87576',
         whatsapp: '916370987576',
         email: 'orissa.noble.ct@aopstsma.in',
-        photo: '/assets/img/secretary-alia-pradhan.jpg',
+        photo: '/assets/img/secretary-avatar.svg',
       },
       batches: [
         {
@@ -1177,13 +1177,13 @@ export function getSchoolFullDetails(school: School, fallbackIndex = 1): SchoolF
         pin: '751007',
       },
       secretary: {
-        name: 'Nirmal Kanta Mohanty',
+        name: 'xxxxxxxxxx',
         designation: 'Secretary / Headmaster',
         idCardNo: 'AOP-HM-BBS-01',
-        phone: '+91 93382 34882 / 0674-2581927',
-        whatsapp: '919338234882',
+        phone: '0674-2581927 / +91 63709 87576',
+        whatsapp: '916370987576',
         email: 'rajadhani.bbsr@aopstsma.in',
-        photo: '/assets/img/president-nirmal-kanta-mohanty.jpg',
+        photo: '/assets/img/secretary-avatar.svg',
       },
       batches: [
         {
@@ -1258,7 +1258,7 @@ export function getSchoolFullDetails(school: School, fallbackIndex = 1): SchoolF
       pin,
     },
     secretary: {
-      name: school.secretaryName || `Secretary (${cleanLocality || school.name})`,
+      name: school.secretaryName || 'xxxxxxxxxx',
       designation: 'Secretary',
       idCardNo: `AOP-SEC-${prefix}-${String(sl).padStart(2, '0')}`,
       phone: school.secretaryPhone || '+91 63709 87576',

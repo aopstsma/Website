@@ -1160,11 +1160,11 @@ export default function SchoolDashboardPage() {
                 </div>
                 <div style={{ textAlign: 'center' }}>
                   <div style={{ fontFamily: 'serif', fontStyle: 'italic', fontSize: '1.1rem', color: '#0B2545', fontWeight: 700 }}>
-                    Raj Kishore Jena
+                    Alia Pradhan
                   </div>
                   <div style={{ width: '130px', height: '1px', background: '#94A3B8', margin: '0.2rem auto' }} />
                   <small style={{ fontSize: '0.75rem', color: '#64748B', display: 'block', fontWeight: 600 }}>
-                    General Secretary, AOPSTSMA
+                    Secretary, AOPSTSMA
                   </small>
                 </div>
               </div>

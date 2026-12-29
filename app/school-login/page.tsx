@@ -15,7 +15,7 @@ export default function SchoolLoginPage() {
   // DR OTP Form State
   const [selectedZone, setSelectedZone] = useState<string>('bhubaneswar');
   const [selectedSchool, setSelectedSchool] = useState<string>('Orissa Noble C.T. School');
-  const [authorityName, setAuthorityName] = useState<string>('Alia Pradhan');
+  const [authorityName, setAuthorityName] = useState<string>('');
   const [mobileNumber, setMobileNumber] = useState<string>('');
   const [scannedFileName, setScannedFileName] = useState<string | null>(null);
   const [otpStep, setOtpStep] = useState<'details' | 'verify'>('details');
@@ -212,7 +212,9 @@ export default function SchoolLoginPage() {
             sessionStorage.setItem('school_zone', matchedAccount.zoneId);
             sessionStorage.setItem(
               'school_authority',
-              details?.secretary.name || `Secretary (${matchedAccount.schoolName})`
+              details?.secretary.name && details.secretary.name !== 'xxxxxxxxxx'
+                ? details.secretary.name
+                : `Authorized Signatory (${matchedAccount.schoolName})`
             );
           } else {
             const isNoble = cleanUser === 'nobel.bbs';
@@ -222,10 +224,7 @@ export default function SchoolLoginPage() {
               isNoble ? 'Orissa Noble C.T. School' : 'Rajadhani School Of Education'
             );
             sessionStorage.setItem('school_zone', 'bhubaneswar');
-            sessionStorage.setItem(
-              'school_authority',
-              isNoble ? 'Alia Pradhan' : 'Nirmal Kanta Mohanty'
-            );
+            sessionStorage.setItem('school_authority', 'Authorized Signatory');
           }
         }
         router.push('/school-dashboard');
@@ -559,7 +558,7 @@ export default function SchoolLoginPage() {
                     <input
                       type="text"
                       id="authorityName"
-                      placeholder="e.g. Alia Pradhan / President"
+                      placeholder="Enter Authorized Secretary / President Name"
                       value={authorityName}
                       onChange={(e) => setAuthorityName(e.target.value)}
                       required
