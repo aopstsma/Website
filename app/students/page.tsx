@@ -243,17 +243,17 @@ export default function StudentPortalPage() {
     }
 
     const isDemoAuthorized =
-      (cleanId === 'AOP-BBS-2026-8633' && cleanMob === '7683868633') ||
-      (cleanId === 'AOP-BBS-2026-8633' && !cleanMob) ||
-      (!cleanId && cleanMob === '7683868633');
+      (cleanId === 'AOP-BBS-2026-4912' && cleanMob === '8917504912') ||
+      (cleanId === 'AOP-BBS-2026-4912' && !cleanMob) ||
+      (!cleanId && cleanMob === '8917504912');
 
     if (isDemoAuthorized) {
       setSelectedZone('bhubaneswar');
       setSelectedSchool('Rajadhani School Of Education');
-      setStudentName('Demo Paid Student');
-      setMobileNumber('7683868633');
-      setRegistrationNumber('AOP-BBS-2026-8633');
-      setTransactionId('TXN-DEMO-8633');
+      setStudentName('Verified Student');
+      setMobileNumber('8917504912');
+      setRegistrationNumber('AOP-BBS-2026-4912');
+      setTransactionId('TXN-VERIFIED-4912');
       setPaidTimestamp('Verified Paid Access');
       setMode('new_flow');
       setStep('benefits');
