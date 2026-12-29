@@ -129,15 +129,6 @@ export default function ContactClient() {
             </a>
 
             <div className="contact-channel-item">
-              <div className="contact-channel-icon">📍</div>
-              <div className="contact-channel-text">
-                <small>REGISTERED OFFICE (DARPAN: OR/2026/1255091)</small>
-                <strong>Samantarapur, Old Town, Bhubaneswar</strong>
-                <span>Plot No-75/996, Road No 6A, Mahavir Nagar, Samantarapur, PO-Old Town, PS-Sree Lingaraj, Khordha, Odisha &mdash; 751002</span>
-              </div>
-            </div>
-
-            <div className="contact-channel-item">
               <div className="contact-channel-icon">🏢</div>
               <div className="contact-channel-text">
                 <small>CORRESPONDENCE ADDRESS</small>

@@ -166,21 +166,13 @@ export default function AboutPage() {
                   DARPAN ID: OR/2026/1255091 &middot; TRUST REGD. NO. 41082612277
                 </span>
                 <h3 style={{ fontSize: '1.35rem', color: '#0F172A', margin: '0.2rem 0 0' }}>
-                  Registered Office &amp; Correspondence Address
+                  Correspondence Address
                 </h3>
               </div>
             </div>
             <p style={{ fontSize: '0.95rem', color: '#334155', lineHeight: 1.7, margin: '0 0 1rem 0' }}>
               Registered as a Trust under <strong>The Indian Trusts Act, 1882</strong> (Sub-Registrar, Khordha, Odisha &middot; Date of Registration: <strong>05-10-2026</strong> &middot; DARPAN Registration: <strong>17-11-2026</strong>). Working Sectors: <strong>Education &amp; Literacy</strong> (Primary) &amp; <strong>Art &amp; Culture</strong> (Secondary).
             </p>
-            <div style={{ background: '#F8FAFC', borderLeft: '4px solid #D97706', padding: '1rem 1.25rem', borderRadius: '0 8px 8px 0', marginBottom: '0.9rem' }}>
-              <small style={{ display: 'block', fontSize: '0.74rem', fontWeight: 800, color: '#D97706', textTransform: 'uppercase', marginBottom: '0.2rem' }}>
-                Registered Office Address
-              </small>
-              <strong style={{ display: 'block', fontSize: '1rem', color: '#0B2545', marginBottom: '0.2rem' }}>
-                Plot No-75/996, Road No 6A, Mahavir Nagar, Samantarapur, PO-Old Town, PS-Sree Lingaraj, Bhubaneswar (M.Corp.), Khordha, Odisha &ndash; 751002
-              </strong>
-            </div>
             <div style={{ background: '#F8FAFC', borderLeft: '4px solid #1E40AF', padding: '1rem 1.25rem', borderRadius: '0 8px 8px 0', marginBottom: '1.25rem' }}>
               <small style={{ display: 'block', fontSize: '0.74rem', fontWeight: 800, color: '#1E40AF', textTransform: 'uppercase', marginBottom: '0.2rem' }}>
                 Correspondence Office Address

@@ -134,10 +134,6 @@ export default function SiteFooter() {
                 <span>📍</span>
                 <div>
                   <strong style={{ color: '#FDE68A', display: 'block', marginBottom: '0.15rem' }}>
-                    Registered Office:
-                  </strong>
-                  Plot No-75/996, Road No 6A, Mahavir Nagar, Samantarapur, Old Town, Bhubaneswar, Khordha &ndash; 751002
-                  <strong style={{ color: '#FDE68A', display: 'block', margin: '0.45rem 0 0.15rem' }}>
                     Correspondence Office:
                   </strong>
                   PL-4971/8, V.S.S. Nagar, PO-Saheed Nagar, Bhubaneswar, Khordha, Odisha &ndash; 751007

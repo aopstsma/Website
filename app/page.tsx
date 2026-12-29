@@ -474,8 +474,7 @@ export default function HomePage() {
 
                 <p style={{ fontSize: '0.82rem', color: '#475569', marginTop: '0.4rem', lineHeight: 1.5 }}>
                   <strong>PL-4971/8, V.S.S. Nagar</strong><br />
-                  PO-Saheed Nagar, Bhubaneswar &ndash; 751007<br />
-                  <small style={{ color: '#64748B' }}>Regd: Plot 75/996, Mahavir Nagar &ndash; 751002</small>
+                  PO-Saheed Nagar, Bhubaneswar &ndash; 751007
                 </p>
               </div>
 

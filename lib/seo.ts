@@ -129,10 +129,10 @@ export const organizationSchema = {
     'Registered Trust under The Indian Trusts Act, 1882 (Sub-Registrar, Khordha) representing 90 recognized private secondary training schools across 5 regional zones and 30 districts of Odisha.',
   address: {
     '@type': 'PostalAddress',
-    streetAddress: 'Plot No-75/996, Road No 6A, Mahavir Nagar, Samantarapur, PO-Old Town',
+    streetAddress: 'PL-4971/8, V.S.S. Nagar, PO-Saheed Nagar',
     addressLocality: 'Bhubaneswar',
     addressRegion: 'Odisha',
-    postalCode: '751002',
+    postalCode: '751007',
     addressCountry: 'IN',
   },
   contactPoint: {
@@ -208,10 +208,10 @@ export const faqSchema = {
     },
     {
       '@type': 'Question',
-      name: 'Where is the AOPSTSMA registered office located?',
+      name: 'Where is the AOPSTSMA office located?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'The registered office of AOPSTSMA is at Plot No-75/996, Road No 6A, Mahavir Nagar, Samantarapur, PO-Old Town, Bhubaneswar, Khordha, Odisha — 751002, and the correspondence office is at PL-4971/8, V.S.S. Nagar, PO-Saheed Nagar, Bhubaneswar, Khordha, Odisha — 751007. Contact: +91 63709 87576, Email: info@aopstsma.in.',
+        text: 'The correspondence office of AOPSTSMA is at PL-4971/8, V.S.S. Nagar, PO-Saheed Nagar, Bhubaneswar, Khordha, Odisha — 751007. Contact: +91 63709 87576, Email: info@aopstsma.in.',
       },
     },
   ],
