@@ -383,23 +383,31 @@ export default function SchoolsClient() {
                   </div>
                   <div>
                     &ndash; <strong>Mobile:</strong>{' '}
-                    <a
-                      href={`tel:${(activeZoneObj.president?.phone || '+916370987576').replace(/\s+/g, '')}`}
-                      style={{ color: '#0B2545', fontWeight: 700 }}
-                    >
-                      {activeZoneObj.president?.phone}
-                    </a>
+                    {activeZoneObj.president?.phone && activeZoneObj.president.phone !== 'xxxxxxxxxx' ? (
+                      <a
+                        href={`tel:${activeZoneObj.president.phone.replace(/\s+/g, '')}`}
+                        style={{ color: '#0B2545', fontWeight: 700 }}
+                      >
+                        {activeZoneObj.president.phone}
+                      </a>
+                    ) : (
+                      <span>xxxxxxxxxx</span>
+                    )}
                   </div>
                   <div>
                     &ndash; <strong>Whatsapp:</strong>{' '}
-                    <a
-                      href={`https://wa.me/${activeZoneObj.president?.whatsapp || '916370987576'}`}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      style={{ color: '#15803D', fontWeight: 800, textDecoration: 'underline' }}
-                    >
-                      Chat on WhatsApp ({activeZoneObj.president?.phone})
-                    </a>
+                    {activeZoneObj.president?.whatsapp ? (
+                      <a
+                        href={`https://wa.me/${activeZoneObj.president.whatsapp}`}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        style={{ color: '#15803D', fontWeight: 800, textDecoration: 'underline' }}
+                      >
+                        Chat on WhatsApp ({activeZoneObj.president.phone})
+                      </a>
+                    ) : (
+                      <span>xxxxxxxxxx</span>
+                    )}
                   </div>
                 </div>
               </div>
@@ -410,11 +418,7 @@ export default function SchoolsClient() {
                   <div style={{ display: 'flex', alignItems: 'center', gap: '0.85rem' }}>
                     <div>
                       <span className="czc-role-badge">Zonal Administration</span>
-                      <h3 className="czc-officer-title">
-                        {activeZoneObj.adminOfficer.designation === 'Head Zonal Secretary'
-                          ? 'Head Zonal Secretary'
-                          : 'Administrative Officer'}
-                      </h3>
+                      <h3 className="czc-officer-title">Administrative Officer</h3>
                     </div>
                   </div>
 
@@ -436,23 +440,31 @@ export default function SchoolsClient() {
                     </div>
                     <div>
                       &ndash; <strong>Mobile:</strong>{' '}
-                      <a
-                        href={`tel:${(activeZoneObj.adminOfficer.phone || '+916370987576').replace(/\s+/g, '')}`}
-                        style={{ color: '#0B2545', fontWeight: 700 }}
-                      >
-                        {activeZoneObj.adminOfficer.phone}
-                      </a>
+                      {activeZoneObj.adminOfficer.phone && activeZoneObj.adminOfficer.phone !== 'xxxxxxxxxx' ? (
+                        <a
+                          href={`tel:${activeZoneObj.adminOfficer.phone.replace(/\s+/g, '')}`}
+                          style={{ color: '#0B2545', fontWeight: 700 }}
+                        >
+                          {activeZoneObj.adminOfficer.phone}
+                        </a>
+                      ) : (
+                        <span>xxxxxxxxxx</span>
+                      )}
                     </div>
                     <div>
                       &ndash; <strong>Whatsapp:</strong>{' '}
-                      <a
-                        href={`https://wa.me/${activeZoneObj.adminOfficer.whatsapp || '916370987576'}`}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        style={{ color: '#15803D', fontWeight: 800, textDecoration: 'underline' }}
-                      >
-                        Chat on WhatsApp ({activeZoneObj.adminOfficer.phone})
-                      </a>
+                      {activeZoneObj.adminOfficer.whatsapp ? (
+                        <a
+                          href={`https://wa.me/${activeZoneObj.adminOfficer.whatsapp}`}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          style={{ color: '#15803D', fontWeight: 800, textDecoration: 'underline' }}
+                        >
+                          Chat on WhatsApp ({activeZoneObj.adminOfficer.phone})
+                        </a>
+                      ) : (
+                        <span>xxxxxxxxxx</span>
+                      )}
                     </div>
                   </div>
                 </div>
@@ -727,23 +739,31 @@ export default function SchoolsClient() {
                 </div>
                 <div>
                   &ndash; <strong>Mobile:</strong>{' '}
-                  <a
-                    href={`tel:${activeDetails.secretary.phone.replace(/\s+/g, '')}`}
-                    style={{ color: '#0B2545', fontWeight: 800 }}
-                  >
-                    {activeDetails.secretary.phone}
-                  </a>
+                  {activeDetails.secretary.phone && activeDetails.secretary.phone !== 'xxxxxxxxxx' ? (
+                    <a
+                      href={`tel:${activeDetails.secretary.phone.replace(/\s+/g, '')}`}
+                      style={{ color: '#0B2545', fontWeight: 800 }}
+                    >
+                      {activeDetails.secretary.phone}
+                    </a>
+                  ) : (
+                    <span>xxxxxxxxxx</span>
+                  )}
                 </div>
                 <div>
                   &ndash; <strong>WP (WhatsApp):</strong>{' '}
-                  <a
-                    href={`https://wa.me/${activeDetails.secretary.whatsapp}`}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    style={{ color: '#15803D', fontWeight: 800, textDecoration: 'underline' }}
-                  >
-                    {activeDetails.secretary.phone} (Click to WhatsApp)
-                  </a>
+                  {activeDetails.secretary.whatsapp ? (
+                    <a
+                      href={`https://wa.me/${activeDetails.secretary.whatsapp}`}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      style={{ color: '#15803D', fontWeight: 800, textDecoration: 'underline' }}
+                    >
+                      {activeDetails.secretary.phone} (Click to WhatsApp)
+                    </a>
+                  ) : (
+                    <span>xxxxxxxxxx</span>
+                  )}
                 </div>
                 <hr style={{ border: 'none', borderTop: '1px dashed #D8B4FE', margin: '0.45rem 0' }} />
                 <div>
