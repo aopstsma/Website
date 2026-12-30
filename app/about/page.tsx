@@ -171,7 +171,7 @@ export default function AboutPage() {
               </div>
             </div>
             <p style={{ fontSize: '0.95rem', color: '#334155', lineHeight: 1.7, margin: '0 0 1rem 0' }}>
-              Registered as a Trust under <strong>The Indian Trusts Act, 1882</strong> (Sub-Registrar, Khordha, Odisha &middot; Date of Registration: <strong>05-10-2026</strong> &middot; DARPAN Registration: <strong>17-11-2026</strong>). Working Sectors: <strong>Education &amp; Literacy</strong> (Primary) &amp; <strong>Art &amp; Culture</strong> (Secondary).
+              Registered as a Trust under <strong>The Indian Trusts Act, 1882</strong> (Sub-Registrar, Khordha, Odisha). Working Sectors: <strong>Education &amp; Literacy</strong> (Primary) &amp; <strong>Art &amp; Culture</strong> (Secondary).
             </p>
             <div style={{ background: '#F8FAFC', borderLeft: '4px solid #1E40AF', padding: '1rem 1.25rem', borderRadius: '0 8px 8px 0', marginBottom: '1.25rem' }}>
               <small style={{ display: 'block', fontSize: '0.74rem', fontWeight: 800, color: '#1E40AF', textTransform: 'uppercase', marginBottom: '0.2rem' }}>
@@ -185,15 +185,15 @@ export default function AboutPage() {
               </span>
             </div>
             <div style={{ display: 'flex', flexWrap: 'wrap', gap: '1.5rem', fontSize: '0.88rem', color: '#475569' }}>
-              <div>📞 <strong>Helpline:</strong> <a href="tel:+916370987576" style={{ color: '#0B2545', textDecoration: 'none' }}>+91 63709 87576</a></div>
-              <div>✉️ <strong>Official Email:</strong> <a href="mailto:info@aopstsma.in" style={{ color: '#0B2545', textDecoration: 'none' }}>info@aopstsma.in</a></div>
+              <div>📞 <strong>Helpline:</strong> <a href="tel:+916370987576" style={{ color: '#0B2545', textDecoration: 'none', fontWeight: 700 }}><strong>+91 63709 87576</strong></a></div>
+              <div>✉️ <strong>Official Email:</strong> <a href="mailto:info@aopstsma.in" style={{ color: '#0B2545', textDecoration: 'none', fontWeight: 700 }}><strong>info@aopstsma.in</strong></a></div>
               <div>🕒 <strong>Hours:</strong> Mon &ndash; Sat, 10:00 AM &ndash; 6:00 PM</div>
             </div>
           </div>
 
           <div className="note reveal" style={{ marginTop: '2.5rem' }}>
             The full list of zone representatives and executive committee members is being
-            compiled. Member schools can reach the association office on 63709 87576 in the
+            compiled. Member schools can reach the association office on <strong>63709 87576</strong> in the
             meantime.
           </div>
         </div>

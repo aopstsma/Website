@@ -911,7 +911,7 @@ export default function SchoolsClient() {
                   <p style={{ margin: '0.2rem 0 0', fontSize: '0.8rem', color: '#475569' }}>
                     Board of Secondary Education, Orissa &bull; Certified by Headmaster{' '}
                     <strong>{activeDetails.secretary.name}</strong> &bull; Tel:{' '}
-                    <strong>{activeDetails.address.landline || '0674-2397022'}</strong>
+                    <strong>{activeDetails.address.landline || 'XXXXXXXXXX'}</strong>
                   </p>
                 </div>
 
